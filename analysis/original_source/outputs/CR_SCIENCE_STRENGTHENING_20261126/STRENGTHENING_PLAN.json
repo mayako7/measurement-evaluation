@@ -1,0 +1,37 @@
+{
+  "timing": "Recorded before new wide-grid outcomes or any new-cohort model fitting. Retrospective strengthening after earlier LIBS results; not prospective preregistration.",
+  "objective": "Test whether acquisition contrasts persist beyond the original CV boundary and whether a fixed training-only representation-stability diagnostic has value on a newly qualified public cohort.",
+  "wide_grid": {
+    "system": "Existing LIBS cohort, same five outer folds, 56 directions, 3 targets, 32 plans, all original controls and both PCA geometries",
+    "normalized_lambdas": [
+      0.00002,
+      0.0002,
+      0.002,
+      0.02,
+      0.2,
+      2,
+      20,
+      200,
+      2000
+    ],
+    "settings": "All nine fixed lambdas, alpha10, original six-candidate CV and wide nine-candidate CV. Same action-specific inner-MSE objective. No outcome-informed grid enlargement after this step.",
+    "checks": "Original six-candidate/fixed-alpha predictions must reproduce accepted archives; matched-penalty AA must equal repeat in E2; source files unchanged."
+  },
+  "external_eligibility": "A public cohort absent from prior project modeling, with auditable same-material pairing across measurement conditions, at least two distinct A observations, quantitative reference labels, grouping identifiers, and usable held-out materials. Data schema and prior usage are audited before fitting. No reconstruction of missing identities by outcome similarity.",
+  "external_design": "Use released chronological/external split if compatible with paired acquisition; otherwise five deterministic material-group folds with an explicit statement of deviation from the source benchmark. Preserve all technical spectra of a material in one role. Analysis plan and eligibility outcome must be appended before first model fitting. No direct numerical comparison against original paper's differently split benchmark.",
+  "diagnostic": {
+    "views": "Original and training-unit-variance PCA, each with original-six and wide-nine CV selection; four views. All feature learning and hyperparameters fit within training roles.",
+    "flag": "For each context/target, flag fragility if training inner-OOF switch-minus-repeat E2 has both positive and negative values across the four views; zero counted as nonpositive for switching.",
+    "rule": "Choose switch only if all four training inner-OOF E2 differences are strictly positive; otherwise choose repeat. Evaluate the chosen action under the fixed unit-variance/wide-CV head, also report original/wide head sensitivity.",
+    "comparators": [
+      "always repeat",
+      "always switch",
+      "single-view training-CV E2 choice in unit-variance/wide view",
+      "50:50 action randomization expectation"
+    ],
+    "endpoints": "Held-out E2 at 0.5 training SD, RMSE, CCC; action contrasts, training flags vs held-out cross-view sign instability, selection frequency and both fixed comparators. Dependent folds/contexts reported descriptively, no spurious population confidence interval.",
+    "failure_policy": "Retain weak/negative external results. Do not replace this selector after viewing them, claim a universal rule, or relabel reused cohorts as external."
+  },
+  "fallback": "If no eligible new paired-repeat cohort is accessible, document the screening failures, complete wide-grid strengthening and existing-system transport diagnostics with honest reuse labels; do not claim external validation.",
+  "scope": "No new wet-lab data, equal-operating-cost claims or NCS acceptance claim. Preserve accepted revision; new results saved separately."
+}

@@ -1,0 +1,11 @@
+fold,representation,setting,action,advantage_pp
+0,original,CV_BASE6,AA_blocks,0.080292449903959701
+0,original,CV_BASE6,AA_matched_penalty,0
+1,original,CV_BASE6,AA_blocks,0.42003119897109081
+1,original,CV_BASE6,AA_matched_penalty,0
+2,original,CV_BASE6,AA_blocks,0.18731139499721611
+2,original,CV_BASE6,AA_matched_penalty,0
+3,original,CV_BASE6,AA_blocks,0.3780569798844377
+3,original,CV_BASE6,AA_matched_penalty,0
+4,original,CV_BASE6,AA_blocks,0.051179182299116298
+4,original,CV_BASE6,AA_matched_penalty,0

@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-05",
+  "scope": "LIBS original five 120-fit/30-test material folds; all 3 targets,56 directions,32 plans. No downstream reliability refitting in this nonlinear boundary experiment.",
+  "models": [
+    {
+      "model": "RBF_CV",
+      "representation": "original",
+      "mean": 0.7357031550707498,
+      "min": 0.26935917888151223,
+      "max": 1.2951033138011314
+    },
+    {
+      "model": "RBF_CV",
+      "representation": "scaled",
+      "mean": -0.05202645090257165,
+      "min": -0.377303016215421,
+      "max": 0.5498244122374658
+    },
+    {
+      "model": "RF",
+      "representation": "original",
+      "mean": 0.6726321587730884,
+      "min": 0.34849698076006985,
+      "max": 1.3340515227952172
+    },
+    {
+      "model": "RF",
+      "representation": "scaled",
+      "mean": 0.6726321587730884,
+      "min": 0.34849698076006985,
+      "max": 1.3340515227952172
+    },
+    {
+      "model": "Ridge_CV",
+      "representation": "original",
+      "mean": 0.9347596270593037,
+      "min": 0.6392996743247851,
+      "max": 1.1594478373058574
+    },
+    {
+      "model": "Ridge_CV",
+      "representation": "scaled",
+      "mean": -0.017248681219216567,
+      "min": -0.6160571921652424,
+      "max": 0.2704601996479183
+    }
+  ],
+  "scaling": {
+    "RF": {
+      "contexts": 840,
+      "context_sign_changes": 0,
+      "fold_macro_sign_changes": 0,
+      "max_abs_context_contrast_change_pp": 0.0,
+      "mean_scaling_change_pp": 0.0
+    },
+    "RBF_CV": {
+      "contexts": 840,
+      "context_sign_changes": 316,
+      "fold_macro_sign_changes": 4,
+      "max_abs_context_contrast_change_pp": 25.959429824561404,
+      "mean_scaling_change_pp": -0.7877296059733215
+    },
+    "Ridge_CV": {
+      "contexts": 840,
+      "context_sign_changes": 249,
+      "fold_macro_sign_changes": 2,
+      "max_abs_context_contrast_change_pp": 11.799568965517215,
+      "mean_scaling_change_pp": -0.9520083082785203
+    }
+  },
+  "checks": {
+    "max_sklearn_RBF_prediction_error": 9.913847520692798e-12,
+    "max_compensated_kernel_error": 2.55351295663786e-15,
+    "max_compensated_prediction_error": 6.95221658020273e-13,
+    "max_RF_prediction_change": 0.0,
+    "RF_changed_predictions": 0,
+    "RF_total_predictions": 518400,
+    "RF_matching_tree_structures": 69120,
+    "RF_total_trees": 69120
+  },
+  "RF_prediction_instances_compared": 518400,
+  "RF_changed_prediction_instances": 0,
+  "RF_matching_tree_structures": 69120,
+  "RF_total_tree_structures": 69120,
+  "independent_metric_reconstruction_max_error": 1.1102230246251565e-16,
+  "grid_boundaries": {
+    "original": {
+      "penalty_boundary_count": 1,
+      "bandwidth_boundary_count": 527,
+      "selection_units": 540
+    },
+    "scaled": {
+      "penalty_boundary_count": 1,
+      "bandwidth_boundary_count": 540,
+      "selection_units": 540
+    }
+  },
+  "protocol_sha256": "79921142cceb9a49f4ba6ac1342babea76608f8e1b9d841c816007b490df621e",
+  "raw_test_materials_each_once": true,
+  "Ridge_reference_source_sha256": "fea24cf40673804be144842a47a87733f359d9bd6cfde13d01f7c14ac0c5d77b"
+}

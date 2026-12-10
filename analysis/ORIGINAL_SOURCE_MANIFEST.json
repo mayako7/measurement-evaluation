@@ -1,0 +1,129 @@
+{
+  "files": [
+    {
+      "path": "analysis/original_source/outputs/CR_REVISION_20261126/archive_identity.py",
+      "bytes": 620,
+      "sha256": "becd762f219df92fee27df303458c16c776bc5a1b3f42ba9a2709277c1cba124"
+    },
+    {
+      "path": "analysis/original_source/outputs/CR_REVISION_20261126/bootstrap_endpoints.py",
+      "bytes": 3857,
+      "sha256": "34627a3ebeb1b4af9f5c3aa9d0b0ee6182b44460b12fee18965673bb1fd07062"
+    },
+    {
+      "path": "analysis/original_source/outputs/CR_REVISION_20261126/check_fdr_algorithm.py",
+      "bytes": 3060,
+      "sha256": "bb3850265f65514bc90f602dc20147859869724afd692d5733d9d10087452dfb"
+    },
+    {
+      "path": "analysis/original_source/outputs/CR_REVISION_20261126/check_refit_uq.py",
+      "bytes": 3113,
+      "sha256": "cd118e47966ec371f5f7920ed5199ae9c724d14907513c41b91b831ef8d157ea"
+    },
+    {
+      "path": "analysis/original_source/outputs/CR_REVISION_20261126/ordering_fdr.py",
+      "bytes": 4532,
+      "sha256": "ac3289313097f9f1110aa4ab91eb47d1129b18ebc7ba907bc8590d57e5b40b7f"
+    },
+    {
+      "path": "analysis/original_source/outputs/CR_REVISION_20261126/paper_common.py",
+      "bytes": 654,
+      "sha256": "fc051d66c25465f74c3410daf8e207d31c83c4301f0e2c9125cb1813c33461ac"
+    },
+    {
+      "path": "analysis/original_source/outputs/CR_REVISION_20261126/run_fdr_baselines.py",
+      "bytes": 3504,
+      "sha256": "aa529b795dab11b888706f938426676dc099a7f53374eaac42b0205927518648"
+    },
+    {
+      "path": "analysis/original_source/outputs/CR_REVISION_20261126/run_full_refits.py",
+      "bytes": 8912,
+      "sha256": "48235ea8f239b71db959b711b52bf2099f27bab664c7eae95b930021a0e7ef48"
+    },
+    {
+      "path": "analysis/original_source/outputs/CR_REVISION_20261126/run_mechanism.py",
+      "bytes": 8434,
+      "sha256": "3a17508a541bab8dc28f9cd0d9b05322fb5c10aa9f97d9542a0f750f18467fa0"
+    },
+    {
+      "path": "analysis/original_source/outputs/CR_REVISION_20261126/scientific_decisions.py",
+      "bytes": 5814,
+      "sha256": "6a785ab4e2a13b1d5db668467a55cc66ed760d4c2ced6ec132705849017e9b37"
+    },
+    {
+      "path": "analysis/original_source/outputs/CR_SCIENCE_STRENGTHENING_20261126/paper_common.py",
+      "bytes": 654,
+      "sha256": "fc051d66c25465f74c3410daf8e207d31c83c4301f0e2c9125cb1813c33461ac"
+    },
+    {
+      "path": "analysis/original_source/outputs/CR_SCIENCE_STRENGTHENING_20261126/prepare_mango_cache.py",
+      "bytes": 3042,
+      "sha256": "a07e6c50b00855234d6c03f77d35831c2fda1542b9a685a17e96f542662f6c6f"
+    },
+    {
+      "path": "analysis/original_source/outputs/CR_SCIENCE_STRENGTHENING_20261126/qualify_mango.py",
+      "bytes": 1964,
+      "sha256": "c60362e00bf7bb2fba80e905dff67b0d3b7d842ea2f5e0865b8707313da8a853"
+    },
+    {
+      "path": "analysis/original_source/outputs/CR_SCIENCE_STRENGTHENING_20261126/qualify_mango_conditions.py",
+      "bytes": 1796,
+      "sha256": "2b7f90027075c33ec18a7d7ad979c50646ad1496fd52bf3315f980841dadb995"
+    },
+    {
+      "path": "analysis/original_source/outputs/CR_SCIENCE_STRENGTHENING_20261126/run_external.py",
+      "bytes": 11030,
+      "sha256": "23d39e91646c97a7621519180c4361cca00f96fda6b8293bb879dd7dbf457c8f"
+    },
+    {
+      "path": "analysis/original_source/outputs/CR_SCIENCE_STRENGTHENING_20261126/run_wide_grid.py",
+      "bytes": 9258,
+      "sha256": "cc60ae8bb832acb359298aa65bd3548f11696d9539c71df5daa4645640bd4832"
+    },
+    {
+      "path": "analysis/original_source/outputs/MEASUREMENT_RELIABILITY_EXPANSION_2026-11-26/load_libs_expansion.py",
+      "bytes": 3510,
+      "sha256": "96b95bf886dadecfc4ddece52a30da723b1788732a70278e7f30be9b25148f06"
+    },
+    {
+      "path": "analysis/original_source/outputs/MEASUREMENT_RELIABILITY_EXPANSION_2026-11-26/reliability_core.py",
+      "bytes": 6583,
+      "sha256": "3aaf6dc4dc72183ebfabf141140e34b00fd68d6229017886902f5a66cbdb11d3"
+    },
+    {
+      "path": "analysis/original_source/outputs/MEASUREMENT_RELIABILITY_EXPANSION_2026-11-26/reliability_data.py",
+      "bytes": 1981,
+      "sha256": "9045903ec1d14ef673d3310ce6e1e085dc9d9592ccbbfac01385b888a01142a3"
+    },
+    {
+      "path": "analysis/original_source/outputs/MEASUREMENT_RELIABILITY_EXPANSION_2026-11-26/replay_core.py",
+      "bytes": 7864,
+      "sha256": "9fdb121649999ff14cbe480720b70be67649779cd0845dbea4df7936775056bd"
+    },
+    {
+      "path": "analysis/original_source/outputs/MEASUREMENT_RELIABILITY_EXPANSION_2026-11-26/run_raman_expansion.py",
+      "bytes": 6406,
+      "sha256": "f40f8f68ea102479db949e984ab68bd5abc7022ad9c963bb17b078e2369c3f9c"
+    },
+    {
+      "path": "analysis/original_source/outputs/MEASUREMENT_RELIABILITY_EXPANSION_2026-11-26/run_reliability.py",
+      "bytes": 5900,
+      "sha256": "78ca0d6c7ff7c07bb83df37c597859083df3ee596ce60cd763a0821c41df7d3d"
+    },
+    {
+      "path": "analysis/original_source/outputs/MEASUREMENT_RELIABILITY_EXPANSION_2026-11-26/run_robustness.py",
+      "bytes": 1437,
+      "sha256": "02a9643e0ebe9a6fdb5ec5138378e3ca1c012513eb6a71513a303b28c79d2349"
+    },
+    {
+      "path": "analysis/original_source/outputs/MEASUREMENT_RELIABILITY_EXPANSION_2026-11-26/run_sugarcane_expansion.py",
+      "bytes": 4026,
+      "sha256": "01b8a990ea2f6d633c13ad0b30dc171c72506301a4e0d51f023023aa3edd54d7"
+    },
+    {
+      "path": "analysis/original_source/outputs/MEASUREMENT_RELIABILITY_EXPANSION_2026-11-26/standalone_loaders.py",
+      "bytes": 7891,
+      "sha256": "475bd273d2b051d23f643a271d6712b531543a78bed35854f4d56230b956c906"
+    }
+  ]
+}

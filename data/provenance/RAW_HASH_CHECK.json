@@ -1,0 +1,49 @@
+{
+  "systems": {
+    "LIBS": {
+      "files": 1202,
+      "bytes": 4115535800,
+      "statuses": {
+        "MATCH": 1202
+      }
+    },
+    "MANGO": {
+      "files": 3,
+      "bytes": 295288901,
+      "statuses": {
+        "MATCH": 3
+      }
+    },
+    "RAMAN": {
+      "files": 24,
+      "bytes": 60503840,
+      "statuses": {
+        "MATCH": 24
+      }
+    },
+    "SUGARCANE": {
+      "files": 10,
+      "bytes": 1749759,
+      "statuses": {
+        "MATCH": 10
+      }
+    },
+    "WHEAT": {
+      "files": 5,
+      "bytes": 17525026,
+      "statuses": {
+        "MATCH": 5
+      }
+    },
+    "WVAPOL": {
+      "files": 4,
+      "bytes": 9430334,
+      "statuses": {
+        "MATCH": 4
+      }
+    }
+  },
+  "elapsed_seconds": 10.111124038696289,
+  "missing_or_changed": [],
+  "total_matching_files": 1248
+}

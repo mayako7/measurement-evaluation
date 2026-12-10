@@ -1,0 +1,224 @@
+[
+  {
+    "figure": 1,
+    "panel": "a",
+    "question": "What changes between the two acquisition actions?",
+    "source": "Protocol schematic, not simulated observations"
+  },
+  {
+    "figure": 1,
+    "panel": "b",
+    "question": "What physical condition differences do the records contain?",
+    "source": "PLOT_PAYLOAD.Raw_LIBS; FIGURE_RAW_SOURCES.json"
+  },
+  {
+    "figure": 1,
+    "panel": "c",
+    "question": "Does the system-average preference reverse on the same subdivisions?",
+    "source": "FIGURE_REFIT_PAIRED.csv"
+  },
+  {
+    "figure": 1,
+    "panel": "d",
+    "question": "How consistent is the reversal below the system-average level?",
+    "source": "LIBS_TARGET_REFITS.csv"
+  },
+  {
+    "figure": 1,
+    "panel": "e",
+    "question": "How does computation dependence differ in another system?",
+    "source": "FIGURE_REFIT_PAIRED.csv"
+  },
+  {
+    "figure": 1,
+    "panel": "f",
+    "question": "How does computation dependence differ in another system?",
+    "source": "FIGURE_REFIT_PAIRED.csv"
+  },
+  {
+    "figure": 2,
+    "panel": "a",
+    "question": "Why can duplication and coordinate scaling alter a gain?",
+    "source": "Analytical identities in manuscript; schematic"
+  },
+  {
+    "figure": 2,
+    "panel": "b",
+    "question": "Does a gain remain when no second-condition information is added?",
+    "source": "WIDE_FOLD_MEANS.csv: original CV_BASE6 A+A controls"
+  },
+  {
+    "figure": 2,
+    "panel": "c",
+    "question": "Does real pairing carry predictive information?",
+    "source": "WIDE_FOLD_MEANS.csv: original CV_BASE6 B controls"
+  },
+  {
+    "figure": 2,
+    "panel": "d",
+    "question": "How does the complete penalty response depend on the retained coordinate metric?",
+    "source": "PLOT_PAYLOAD.Mechanism_curve_original"
+  },
+  {
+    "figure": 2,
+    "panel": "e",
+    "question": "How does the complete penalty response depend on the retained coordinate metric?",
+    "source": "PLOT_PAYLOAD.Mechanism_curve_pc_unit_variance"
+  },
+  {
+    "figure": 2,
+    "panel": "f",
+    "question": "Does widening the penalty search remove coordinate dependence?",
+    "source": "WIDE_FOLD_MEANS.csv: real_AB all grids and coordinates"
+  },
+  {
+    "figure": 3,
+    "panel": "a",
+    "question": "What makes the chronological cohort test different from a new subdivision?",
+    "source": "MANGO_QUALIFICATION.json and EXTERNAL_CELLS.csv"
+  },
+  {
+    "figure": 3,
+    "panel": "b",
+    "question": "Does rescaling change the primary held-out acquisition contrast?",
+    "source": "EXTERNAL_ACTION_CONTRASTS.csv: instrument_high, 2017, CV_WIDE"
+  },
+  {
+    "figure": 3,
+    "panel": "c",
+    "question": "How does the contrast change across additional temperature cohorts?",
+    "source": "EXTERNAL_ACTION_CONTRASTS.csv: instrument_low/mid, 2017, CV_WIDE"
+  },
+  {
+    "figure": 3,
+    "panel": "d",
+    "question": "Does the same representation behave consistently in later years?",
+    "source": "EXTERNAL_ACTION_CONTRASTS.csv: temperature_15006, CV_WIDE"
+  },
+  {
+    "figure": 3,
+    "panel": "e",
+    "question": "What happens when model class changes on the same retained original components?",
+    "source": "EXTERNAL_ACTION_CONTRASTS.csv: PLS_original_PCs, PLS_CV"
+  },
+  {
+    "figure": 3,
+    "panel": "f",
+    "question": "Does the predeclared four-view rule beat both fixed actions?",
+    "source": "PLOT_PAYLOAD.Mango_fixed_rule; EXTERNAL_POLICY_CONTRASTS.csv"
+  },
+  {
+    "figure": 4,
+    "panel": "a",
+    "question": "Which physical measurement family underlies the stress query?",
+    "source": "PLOT_PAYLOAD.Raw_RAMAN; FIGURE_RAW_SOURCES.json"
+  },
+  {
+    "figure": 4,
+    "panel": "b",
+    "question": "Can high coverage coexist with wrong accepted comparisons?",
+    "source": "REFIT_UQ_UNITS.csv; PLOT_PAYLOAD.Stress_error"
+  },
+  {
+    "figure": 4,
+    "panel": "c",
+    "question": "How variable is accepted error across refits?",
+    "source": "REFIT_UQ_UNITS.csv: all 24 nonempty Raman refits"
+  },
+  {
+    "figure": 4,
+    "panel": "d",
+    "question": "What empirical FDP accompanies the FDR outputs?",
+    "source": "PLOT_PAYLOAD.FDR_observed; FDR_FULL_BATCH_SUMMARY.csv"
+  },
+  {
+    "figure": 4,
+    "panel": "e",
+    "question": "Which comparisons remain under the different guarantees?",
+    "source": "PLOT_PAYLOAD.Guarantee_certification; scalar target query, CV Ridge, 50% calibration"
+  },
+  {
+    "figure": 4,
+    "panel": "f",
+    "question": "How does held-out output change with calibration allocation?",
+    "source": "FIG4_BUDGET_SOURCE.csv: exact U-eBH expectation, full batch, CV Ridge, target_mean"
+  },
+  {
+    "figure": 4,
+    "panel": "g",
+    "question": "Which resource restriction belongs to each guarantee?",
+    "source": "FIG4_BUDGET_SOURCE.csv; analytical zero-error risk bound"
+  },
+  {
+    "figure": 5,
+    "panel": "a",
+    "question": "Which measured signals underlie protein comparisons?",
+    "source": "PLOT_PAYLOAD.Raw_WHEAT; FIGURE_RAW_SOURCES.json"
+  },
+  {
+    "figure": 5,
+    "panel": "b",
+    "question": "How do the same paired observations connect to LMA and water quantity?",
+    "source": "PLOT_PAYLOAD.Raw_WVAPOL; FIGURE_RAW_SOURCES.json"
+  },
+  {
+    "figure": 5,
+    "panel": "c",
+    "question": "Which traceable material comparison survives the interval and physical threshold?",
+    "source": "PLOT_PAYLOAD.Pair_protein; FIGURE_PAIR_CODES.csv"
+  },
+  {
+    "figure": 5,
+    "panel": "f",
+    "question": "How many comparisons remain as the required physical gap and reference bound increase?",
+    "source": "PLOT_PAYLOAD.Threshold_protein; RAW_UNIT_SUMMARY.csv (archived)"
+  },
+  {
+    "figure": 5,
+    "panel": "d",
+    "question": "Which traceable material comparison survives the interval and physical threshold?",
+    "source": "PLOT_PAYLOAD.Pair_LMA; FIGURE_PAIR_CODES.csv"
+  },
+  {
+    "figure": 5,
+    "panel": "g",
+    "question": "How many comparisons remain as the required physical gap and reference bound increase?",
+    "source": "PLOT_PAYLOAD.Threshold_LMA; RAW_UNIT_SUMMARY.csv (archived)"
+  },
+  {
+    "figure": 5,
+    "panel": "e",
+    "question": "Which traceable material comparison survives the interval and physical threshold?",
+    "source": "PLOT_PAYLOAD.Pair_WQ; FIGURE_PAIR_CODES.csv"
+  },
+  {
+    "figure": 5,
+    "panel": "h",
+    "question": "How many comparisons remain as the required physical gap and reference bound increase?",
+    "source": "PLOT_PAYLOAD.Threshold_WQ; RAW_UNIT_SUMMARY.csv (archived)"
+  },
+  {
+    "figure": 10,
+    "panel": "a",
+    "question": "What paired physical responses were used as representative illustrations?",
+    "source": "PLOT_PAYLOAD.Raw_RAMAN; FIGURE_RAW_SOURCES.json"
+  },
+  {
+    "figure": 10,
+    "panel": "b",
+    "question": "What paired physical responses were used as representative illustrations?",
+    "source": "PLOT_PAYLOAD.Raw_LIBS; FIGURE_RAW_SOURCES.json"
+  },
+  {
+    "figure": 10,
+    "panel": "c",
+    "question": "What paired physical responses were used as representative illustrations?",
+    "source": "PLOT_PAYLOAD.Raw_WHEAT; FIGURE_RAW_SOURCES.json"
+  },
+  {
+    "figure": 10,
+    "panel": "d",
+    "question": "What paired physical responses were used as representative illustrations?",
+    "source": "PLOT_PAYLOAD.Raw_WVAPOL; FIGURE_RAW_SOURCES.json"
+  }
+]

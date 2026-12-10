@@ -1,0 +1,2446 @@
+{
+  "status": "STRUCTURE_CHECKED_NO_MODELS",
+  "duplicate_rows": 0,
+  "duplicate_record_conflicts": 0,
+  "eligible_pairs": [
+    {
+      "A": 15006,
+      "B": 15016,
+      "materials": 2006,
+      "populations": 49,
+      "season_counts": {
+        "2017": 1025,
+        "2015": 544,
+        "2016": 437
+      },
+      "temperature_counts": {
+        "undef": 12122,
+        "high": 6582,
+        "mid": 6386,
+        "low": 5998
+      }
+    },
+    {
+      "A": 15006,
+      "B": 15014,
+      "materials": 1557,
+      "populations": 36,
+      "season_counts": {
+        "2016": 507,
+        "2015": 464,
+        "2017": 426,
+        "2019": 160
+      },
+      "temperature_counts": {
+        "undef": 14637,
+        "high": 4511,
+        "mid": 4452,
+        "low": 3938
+      }
+    },
+    {
+      "A": 14002,
+      "B": 15015,
+      "materials": 1277,
+      "populations": 29,
+      "season_counts": {
+        "2016": 780,
+        "2017": 424,
+        "2018": 73
+      },
+      "temperature_counts": {
+        "undef": 16481,
+        "mid": 915,
+        "low": 907
+      }
+    },
+    {
+      "A": 15015,
+      "B": 15038,
+      "materials": 1261,
+      "populations": 29,
+      "season_counts": {
+        "2016": 765,
+        "2017": 424,
+        "2018": 72
+      },
+      "temperature_counts": {
+        "undef": 16099,
+        "mid": 1077,
+        "low": 1069
+      }
+    },
+    {
+      "A": 14002,
+      "B": 15038,
+      "materials": 1247,
+      "populations": 28,
+      "season_counts": {
+        "2016": 711,
+        "2017": 424,
+        "2018": 112
+      },
+      "temperature_counts": {
+        "undef": 16682,
+        "mid": 915,
+        "low": 907
+      }
+    },
+    {
+      "A": 15006,
+      "B": 15029,
+      "materials": 1192,
+      "populations": 29,
+      "season_counts": {
+        "2017": 764,
+        "2015": 260,
+        "2016": 168
+      },
+      "temperature_counts": {
+        "undef": 10163,
+        "mid": 3340,
+        "high": 3238,
+        "low": 3134
+      }
+    },
+    {
+      "A": 15014,
+      "B": 15016,
+      "materials": 1150,
+      "populations": 27,
+      "season_counts": {
+        "2015": 464,
+        "2016": 437,
+        "2017": 109,
+        "2020": 100,
+        "2018": 40
+      },
+      "temperature_counts": {
+        "undef": 8519,
+        "high": 4511,
+        "mid": 4452,
+        "low": 3938
+      }
+    },
+    {
+      "A": 15006,
+      "B": 17033,
+      "materials": 1101,
+      "populations": 26,
+      "season_counts": {
+        "2017": 941,
+        "2019": 160
+      },
+      "temperature_counts": {
+        "undef": 10621,
+        "mid": 1674,
+        "high": 1667,
+        "low": 1656
+      }
+    },
+    {
+      "A": 15006,
+      "B": 15023,
+      "materials": 1092,
+      "populations": 27,
+      "season_counts": {
+        "2017": 714,
+        "2015": 378
+      },
+      "temperature_counts": {
+        "undef": 10789,
+        "mid": 3992,
+        "high": 3811,
+        "low": 3238
+      }
+    },
+    {
+      "A": 15014,
+      "B": 15038,
+      "materials": 1082,
+      "populations": 25,
+      "season_counts": {
+        "2017": 388,
+        "2016": 346,
+        "2020": 308,
+        "2018": 40
+      },
+      "temperature_counts": {
+        "undef": 13235,
+        "mid": 595,
+        "low": 587
+      }
+    },
+    {
+      "A": 15006,
+      "B": 16041,
+      "materials": 1029,
+      "populations": 24,
+      "season_counts": {
+        "2017": 869,
+        "2019": 160
+      },
+      "temperature_counts": {
+        "undef": 13719,
+        "high": 1200,
+        "mid": 1200,
+        "low": 1196
+      }
+    },
+    {
+      "A": 15016,
+      "B": 15029,
+      "materials": 1028,
+      "populations": 25,
+      "season_counts": {
+        "2017": 636,
+        "2015": 224,
+        "2016": 168
+      },
+      "temperature_counts": {
+        "undef": 6319,
+        "mid": 3340,
+        "high": 3238,
+        "low": 3134
+      }
+    },
+    {
+      "A": 15016,
+      "B": 17033,
+      "materials": 1019,
+      "populations": 26,
+      "season_counts": {
+        "2017": 980,
+        "2020": 39
+      },
+      "temperature_counts": {
+        "undef": 8968,
+        "mid": 1674,
+        "high": 1667,
+        "low": 1656
+      }
+    },
+    {
+      "A": 14002,
+      "B": 15023,
+      "materials": 1007,
+      "populations": 24,
+      "season_counts": {
+        "2016": 579,
+        "2017": 315,
+        "2018": 113
+      },
+      "temperature_counts": {
+        "undef": 13840,
+        "mid": 915,
+        "low": 907
+      }
+    },
+    {
+      "A": 14002,
+      "B": 15014,
+      "materials": 1004,
+      "populations": 23,
+      "season_counts": {
+        "2017": 548,
+        "2016": 416,
+        "2018": 40
+      },
+      "temperature_counts": {
+        "undef": 14173,
+        "mid": 595,
+        "low": 587
+      }
+    },
+    {
+      "A": 16041,
+      "B": 17033,
+      "materials": 988,
+      "populations": 24,
+      "season_counts": {
+        "2017": 687,
+        "2019": 160,
+        "2018": 102,
+        "2020": 39
+      },
+      "temperature_counts": {
+        "undef": 11405,
+        "high": 1200,
+        "mid": 1200,
+        "low": 1196
+      }
+    },
+    {
+      "A": 15015,
+      "B": 15023,
+      "materials": 982,
+      "populations": 24,
+      "season_counts": {
+        "2016": 633,
+        "2017": 275,
+        "2018": 74
+      },
+      "temperature_counts": {
+        "undef": 12785,
+        "mid": 1077,
+        "low": 1069
+      }
+    },
+    {
+      "A": 15023,
+      "B": 30004,
+      "materials": 968,
+      "populations": 25,
+      "season_counts": {
+        "2017": 590,
+        "2016": 378
+      },
+      "temperature_counts": {
+        "undef": 11733,
+        "mid": 574,
+        "low": 567
+      }
+    },
+    {
+      "A": 15014,
+      "B": 15023,
+      "materials": 951,
+      "populations": 23,
+      "season_counts": {
+        "2015": 378,
+        "2017": 275,
+        "2016": 216,
+        "2019": 42,
+        "2018": 40
+      },
+      "temperature_counts": {
+        "undef": 9236,
+        "mid": 4587,
+        "low": 3825,
+        "high": 3811
+      }
+    },
+    {
+      "A": 15023,
+      "B": 15038,
+      "materials": 951,
+      "populations": 23,
+      "season_counts": {
+        "2016": 564,
+        "2017": 275,
+        "2018": 112
+      },
+      "temperature_counts": {
+        "undef": 12978,
+        "mid": 1077,
+        "low": 1069
+      }
+    },
+    {
+      "A": 15029,
+      "B": 16041,
+      "materials": 945,
+      "populations": 23,
+      "season_counts": {
+        "2017": 789,
+        "2019": 77,
+        "2020": 40,
+        "2018": 39
+      },
+      "temperature_counts": {
+        "undef": 9499,
+        "high": 1200,
+        "mid": 1200,
+        "low": 1196
+      }
+    },
+    {
+      "A": 15016,
+      "B": 16041,
+      "materials": 942,
+      "populations": 25,
+      "season_counts": {
+        "2017": 730,
+        "2018": 152,
+        "2020": 60
+      },
+      "temperature_counts": {
+        "undef": 10786,
+        "high": 1200,
+        "mid": 1200,
+        "low": 1196
+      }
+    },
+    {
+      "A": 15006,
+      "B": 17052,
+      "materials": 838,
+      "populations": 21,
+      "season_counts": {
+        "2017": 838
+      },
+      "temperature_counts": {
+        "undef": 10574
+      }
+    },
+    {
+      "A": 15014,
+      "B": 15015,
+      "materials": 804,
+      "populations": 18,
+      "season_counts": {
+        "2016": 416,
+        "2017": 388
+      },
+      "temperature_counts": {
+        "undef": 11795,
+        "mid": 595,
+        "low": 587
+      }
+    },
+    {
+      "A": 15014,
+      "B": 16041,
+      "materials": 770,
+      "populations": 16,
+      "season_counts": {
+        "2017": 274,
+        "2016": 200,
+        "2019": 160,
+        "2020": 96,
+        "2018": 40
+      },
+      "temperature_counts": {
+        "undef": 14223
+      }
+    },
+    {
+      "A": 14002,
+      "B": 30004,
+      "materials": 758,
+      "populations": 17,
+      "season_counts": {
+        "2016": 552,
+        "2017": 206
+      },
+      "temperature_counts": {
+        "undef": 10487,
+        "mid": 574,
+        "low": 567
+      }
+    },
+    {
+      "A": 15015,
+      "B": 30004,
+      "materials": 746,
+      "populations": 17,
+      "season_counts": {
+        "2016": 580,
+        "2017": 166
+      },
+      "temperature_counts": {
+        "undef": 10231,
+        "mid": 574,
+        "low": 567
+      }
+    },
+    {
+      "A": 15038,
+      "B": 30004,
+      "materials": 729,
+      "populations": 16,
+      "season_counts": {
+        "2016": 563,
+        "2017": 166
+      },
+      "temperature_counts": {
+        "undef": 10061,
+        "mid": 574,
+        "low": 567
+      }
+    },
+    {
+      "A": 16033,
+      "B": 17052,
+      "materials": 694,
+      "populations": 17,
+      "season_counts": {
+        "2017": 694
+      },
+      "temperature_counts": {
+        "undef": 9112
+      }
+    },
+    {
+      "A": 15006,
+      "B": 16033,
+      "materials": 692,
+      "populations": 17,
+      "season_counts": {
+        "2017": 692
+      },
+      "temperature_counts": {
+        "undef": 9106
+      }
+    },
+    {
+      "A": 15006,
+      "B": 30004,
+      "materials": 665,
+      "populations": 17,
+      "season_counts": {
+        "2017": 665
+      },
+      "temperature_counts": {
+        "undef": 8728
+      }
+    },
+    {
+      "A": 16033,
+      "B": 30004,
+      "materials": 630,
+      "populations": 16,
+      "season_counts": {
+        "2017": 630
+      },
+      "temperature_counts": {
+        "undef": 8604
+      }
+    },
+    {
+      "A": 17052,
+      "B": 30004,
+      "materials": 626,
+      "populations": 16,
+      "season_counts": {
+        "2017": 626
+      },
+      "temperature_counts": {
+        "undef": 8569
+      }
+    },
+    {
+      "A": 15038,
+      "B": 16041,
+      "materials": 625,
+      "populations": 14,
+      "season_counts": {
+        "2017": 274,
+        "2016": 200,
+        "2018": 151
+      },
+      "temperature_counts": {
+        "undef": 11590
+      }
+    },
+    {
+      "A": 15023,
+      "B": 16033,
+      "materials": 610,
+      "populations": 15,
+      "season_counts": {
+        "2017": 610
+      },
+      "temperature_counts": {
+        "undef": 8446
+      }
+    },
+    {
+      "A": 15023,
+      "B": 17052,
+      "materials": 606,
+      "populations": 15,
+      "season_counts": {
+        "2017": 606
+      },
+      "temperature_counts": {
+        "undef": 8411
+      }
+    },
+    {
+      "A": 15016,
+      "B": 15023,
+      "materials": 601,
+      "populations": 15,
+      "season_counts": {
+        "2015": 378,
+        "2018": 114,
+        "2017": 109
+      },
+      "temperature_counts": {
+        "undef": 4632,
+        "mid": 3992,
+        "high": 3811,
+        "low": 3238
+      }
+    },
+    {
+      "A": 15029,
+      "B": 17033,
+      "materials": 593,
+      "populations": 15,
+      "season_counts": {
+        "2017": 593
+      },
+      "temperature_counts": {
+        "undef": 4630,
+        "high": 1200,
+        "mid": 1200,
+        "low": 1196
+      }
+    },
+    {
+      "A": 14002,
+      "B": 16041,
+      "materials": 587,
+      "populations": 13,
+      "season_counts": {
+        "2017": 274,
+        "2016": 200,
+        "2018": 113
+      },
+      "temperature_counts": {
+        "undef": 11368
+      }
+    },
+    {
+      "A": 15014,
+      "B": 18007,
+      "materials": 564,
+      "populations": 12,
+      "season_counts": {
+        "2019": 254,
+        "2018": 174,
+        "2020": 136
+      },
+      "temperature_counts": {
+        "undef": 7300
+      }
+    },
+    {
+      "A": 15014,
+      "B": 15029,
+      "materials": 558,
+      "populations": 13,
+      "season_counts": {
+        "2015": 224,
+        "2016": 168,
+        "2017": 166
+      },
+      "temperature_counts": {
+        "undef": 5328,
+        "mid": 2140,
+        "high": 2038,
+        "low": 1938
+      }
+    },
+    {
+      "A": 15015,
+      "B": 16041,
+      "materials": 547,
+      "populations": 12,
+      "season_counts": {
+        "2017": 274,
+        "2016": 200,
+        "2018": 73
+      },
+      "temperature_counts": {
+        "undef": 10568
+      }
+    },
+    {
+      "A": 15014,
+      "B": 30004,
+      "materials": 522,
+      "populations": 11,
+      "season_counts": {
+        "2016": 356,
+        "2017": 166
+      },
+      "temperature_counts": {
+        "undef": 8030,
+        "mid": 574,
+        "low": 567
+      }
+    },
+    {
+      "A": 15016,
+      "B": 15027,
+      "materials": 502,
+      "populations": 13,
+      "season_counts": {
+        "2015": 200,
+        "2017": 148,
+        "2018": 114,
+        "2016": 40
+      },
+      "temperature_counts": {
+        "undef": 5266,
+        "mid": 2240,
+        "high": 2239,
+        "low": 1680
+      }
+    },
+    {
+      "A": 14002,
+      "B": 15006,
+      "materials": 466,
+      "populations": 12,
+      "season_counts": {
+        "2017": 466
+      },
+      "temperature_counts": {
+        "undef": 8353
+      }
+    },
+    {
+      "A": 15006,
+      "B": 15027,
+      "materials": 458,
+      "populations": 12,
+      "season_counts": {
+        "2015": 200,
+        "2017": 148,
+        "2016": 110
+      },
+      "temperature_counts": {
+        "undef": 3433,
+        "mid": 2240,
+        "high": 2239,
+        "low": 1680
+      }
+    },
+    {
+      "A": 15014,
+      "B": 15027,
+      "materials": 456,
+      "populations": 12,
+      "season_counts": {
+        "2015": 160,
+        "2016": 110,
+        "2017": 110,
+        "2018": 40,
+        "2020": 36
+      },
+      "temperature_counts": {
+        "undef": 4518,
+        "mid": 2000,
+        "high": 1999,
+        "low": 1440
+      }
+    },
+    {
+      "A": 14002,
+      "B": 17040,
+      "materials": 426,
+      "populations": 11,
+      "season_counts": {
+        "2017": 426
+      },
+      "temperature_counts": {
+        "undef": 7797
+      }
+    },
+    {
+      "A": 15014,
+      "B": 17040,
+      "materials": 426,
+      "populations": 11,
+      "season_counts": {
+        "2017": 426
+      },
+      "temperature_counts": {
+        "undef": 7797
+      }
+    },
+    {
+      "A": 15014,
+      "B": 17052,
+      "materials": 426,
+      "populations": 10,
+      "season_counts": {
+        "2017": 326,
+        "2020": 100
+      },
+      "temperature_counts": {
+        "undef": 7278
+      }
+    },
+    {
+      "A": 15006,
+      "B": 17040,
+      "materials": 419,
+      "populations": 11,
+      "season_counts": {
+        "2017": 419
+      },
+      "temperature_counts": {
+        "undef": 7733
+      }
+    },
+    {
+      "A": 15006,
+      "B": 18029,
+      "materials": 393,
+      "populations": 8,
+      "season_counts": {
+        "2018": 393
+      },
+      "temperature_counts": {
+        "undef": 2360,
+        "mid": 596,
+        "high": 573,
+        "low": 441
+      }
+    },
+    {
+      "A": 15014,
+      "B": 16032,
+      "materials": 392,
+      "populations": 7,
+      "season_counts": {
+        "2019": 160,
+        "2018": 134,
+        "2020": 98
+      },
+      "temperature_counts": {
+        "undef": 5580
+      }
+    },
+    {
+      "A": 16032,
+      "B": 18007,
+      "materials": 392,
+      "populations": 7,
+      "season_counts": {
+        "2019": 160,
+        "2018": 134,
+        "2020": 98
+      },
+      "temperature_counts": {
+        "undef": 5580
+      }
+    },
+    {
+      "A": 15023,
+      "B": 16041,
+      "materials": 386,
+      "populations": 10,
+      "season_counts": {
+        "2017": 273,
+        "2018": 113
+      },
+      "temperature_counts": {
+        "undef": 8569
+      }
+    },
+    {
+      "A": 15023,
+      "B": 15027,
+      "materials": 383,
+      "populations": 10,
+      "season_counts": {
+        "2015": 160,
+        "2018": 114,
+        "2017": 109
+      },
+      "temperature_counts": {
+        "undef": 4632,
+        "mid": 2000,
+        "high": 1999,
+        "low": 1440
+      }
+    },
+    {
+      "A": 15014,
+      "B": 18044,
+      "materials": 372,
+      "populations": 8,
+      "season_counts": {
+        "2019": 182,
+        "2020": 136,
+        "2018": 54
+      },
+      "temperature_counts": {
+        "undef": 4776
+      }
+    },
+    {
+      "A": 14002,
+      "B": 17052,
+      "materials": 366,
+      "populations": 9,
+      "season_counts": {
+        "2017": 366
+      },
+      "temperature_counts": {
+        "undef": 6042
+      }
+    },
+    {
+      "A": 16041,
+      "B": 18007,
+      "materials": 366,
+      "populations": 8,
+      "season_counts": {
+        "2019": 160,
+        "2018": 110,
+        "2020": 96
+      },
+      "temperature_counts": {
+        "undef": 6500
+      }
+    },
+    {
+      "A": 16041,
+      "B": 30004,
+      "materials": 366,
+      "populations": 7,
+      "season_counts": {
+        "2016": 200,
+        "2017": 166
+      },
+      "temperature_counts": {
+        "undef": 6768
+      }
+    },
+    {
+      "A": 15006,
+      "B": 16048,
+      "materials": 347,
+      "populations": 7,
+      "season_counts": {
+        "2018": 347
+      },
+      "temperature_counts": {
+        "undef": 2192,
+        "mid": 596,
+        "high": 573,
+        "low": 441
+      }
+    },
+    {
+      "A": 15013,
+      "B": 15014,
+      "materials": 344,
+      "populations": 6,
+      "season_counts": {
+        "2019": 160,
+        "2016": 104,
+        "2020": 80
+      },
+      "temperature_counts": {
+        "undef": 5196
+      }
+    },
+    {
+      "A": 15023,
+      "B": 15029,
+      "materials": 344,
+      "populations": 8,
+      "season_counts": {
+        "2015": 178,
+        "2017": 166
+      },
+      "temperature_counts": {
+        "undef": 3984,
+        "mid": 1680,
+        "high": 1578,
+        "low": 1478
+      }
+    },
+    {
+      "A": 16041,
+      "B": 18030,
+      "materials": 344,
+      "populations": 8,
+      "season_counts": {
+        "2018": 229,
+        "2019": 79,
+        "2020": 36
+      },
+      "temperature_counts": {
+        "undef": 4515
+      }
+    },
+    {
+      "A": 16048,
+      "B": 17057,
+      "materials": 342,
+      "populations": 7,
+      "season_counts": {
+        "2018": 342
+      },
+      "temperature_counts": {
+        "undef": 2183,
+        "mid": 586,
+        "high": 560,
+        "low": 433
+      }
+    },
+    {
+      "A": 15006,
+      "B": 17057,
+      "materials": 341,
+      "populations": 7,
+      "season_counts": {
+        "2018": 341
+      },
+      "temperature_counts": {
+        "undef": 2176,
+        "mid": 586,
+        "high": 560,
+        "low": 433
+      }
+    },
+    {
+      "A": 16048,
+      "B": 18029,
+      "materials": 337,
+      "populations": 7,
+      "season_counts": {
+        "2018": 337
+      },
+      "temperature_counts": {
+        "undef": 2139,
+        "mid": 596,
+        "high": 573,
+        "low": 441
+      }
+    },
+    {
+      "A": 15027,
+      "B": 16041,
+      "materials": 336,
+      "populations": 8,
+      "season_counts": {
+        "2018": 113,
+        "2017": 108,
+        "2019": 79,
+        "2020": 36
+      },
+      "temperature_counts": {
+        "undef": 5736
+      }
+    },
+    {
+      "A": 17057,
+      "B": 18029,
+      "materials": 335,
+      "populations": 7,
+      "season_counts": {
+        "2018": 335
+      },
+      "temperature_counts": {
+        "undef": 2139,
+        "mid": 586,
+        "high": 560,
+        "low": 433
+      }
+    },
+    {
+      "A": 17040,
+      "B": 17052,
+      "materials": 323,
+      "populations": 8,
+      "season_counts": {
+        "2017": 323
+      },
+      "temperature_counts": {
+        "undef": 5543
+      }
+    },
+    {
+      "A": 15025,
+      "B": 16041,
+      "materials": 317,
+      "populations": 6,
+      "season_counts": {
+        "2019": 160,
+        "2018": 117,
+        "2020": 40
+      },
+      "temperature_counts": {
+        "undef": 4662
+      }
+    },
+    {
+      "A": 15014,
+      "B": 17033,
+      "materials": 307,
+      "populations": 6,
+      "season_counts": {
+        "2019": 160,
+        "2017": 108,
+        "2020": 39
+      },
+      "temperature_counts": {
+        "undef": 5860
+      }
+    },
+    {
+      "A": 15025,
+      "B": 17033,
+      "materials": 301,
+      "populations": 6,
+      "season_counts": {
+        "2019": 160,
+        "2018": 102,
+        "2020": 39
+      },
+      "temperature_counts": {
+        "undef": 4519
+      }
+    },
+    {
+      "A": 15006,
+      "B": 15015,
+      "materials": 275,
+      "populations": 7,
+      "season_counts": {
+        "2017": 275
+      },
+      "temperature_counts": {
+        "undef": 6363
+      }
+    },
+    {
+      "A": 15006,
+      "B": 15038,
+      "materials": 275,
+      "populations": 7,
+      "season_counts": {
+        "2017": 275
+      },
+      "temperature_counts": {
+        "undef": 6363
+      }
+    },
+    {
+      "A": 18007,
+      "B": 18044,
+      "materials": 270,
+      "populations": 5,
+      "season_counts": {
+        "2020": 136,
+        "2019": 80,
+        "2018": 54
+      },
+      "temperature_counts": {
+        "undef": 4200
+      }
+    },
+    {
+      "A": 15015,
+      "B": 17040,
+      "materials": 269,
+      "populations": 7,
+      "season_counts": {
+        "2017": 269
+      },
+      "temperature_counts": {
+        "undef": 6238
+      }
+    },
+    {
+      "A": 15038,
+      "B": 17040,
+      "materials": 269,
+      "populations": 7,
+      "season_counts": {
+        "2017": 269
+      },
+      "temperature_counts": {
+        "undef": 6238
+      }
+    },
+    {
+      "A": 15023,
+      "B": 17040,
+      "materials": 268,
+      "populations": 7,
+      "season_counts": {
+        "2017": 268
+      },
+      "temperature_counts": {
+        "undef": 6223
+      }
+    },
+    {
+      "A": 16041,
+      "B": 17040,
+      "materials": 267,
+      "populations": 7,
+      "season_counts": {
+        "2017": 267
+      },
+      "temperature_counts": {
+        "undef": 6199
+      }
+    },
+    {
+      "A": 15006,
+      "B": 15013,
+      "materials": 264,
+      "populations": 4,
+      "season_counts": {
+        "2019": 160,
+        "2016": 104
+      },
+      "temperature_counts": {
+        "undef": 3760
+      }
+    },
+    {
+      "A": 15016,
+      "B": 15038,
+      "materials": 260,
+      "populations": 7,
+      "season_counts": {
+        "2018": 151,
+        "2017": 109
+      },
+      "temperature_counts": {
+        "undef": 4846
+      }
+    },
+    {
+      "A": 16041,
+      "B": 18044,
+      "materials": 255,
+      "populations": 5,
+      "season_counts": {
+        "2019": 159,
+        "2020": 96
+      },
+      "temperature_counts": {
+        "undef": 3652
+      }
+    },
+    {
+      "A": 15013,
+      "B": 15025,
+      "materials": 240,
+      "populations": 4,
+      "season_counts": {
+        "2019": 160,
+        "2020": 80
+      },
+      "temperature_counts": {
+        "undef": 4156
+      }
+    },
+    {
+      "A": 15013,
+      "B": 18007,
+      "materials": 240,
+      "populations": 4,
+      "season_counts": {
+        "2019": 160,
+        "2020": 80
+      },
+      "temperature_counts": {
+        "undef": 4156
+      }
+    },
+    {
+      "A": 15014,
+      "B": 15025,
+      "materials": 240,
+      "populations": 4,
+      "season_counts": {
+        "2019": 160,
+        "2020": 80
+      },
+      "temperature_counts": {
+        "undef": 4156
+      }
+    },
+    {
+      "A": 15025,
+      "B": 18007,
+      "materials": 240,
+      "populations": 4,
+      "season_counts": {
+        "2019": 160,
+        "2020": 80
+      },
+      "temperature_counts": {
+        "undef": 4156
+      }
+    },
+    {
+      "A": 15013,
+      "B": 16032,
+      "materials": 238,
+      "populations": 4,
+      "season_counts": {
+        "2019": 160,
+        "2020": 78
+      },
+      "temperature_counts": {
+        "undef": 4120
+      }
+    },
+    {
+      "A": 15025,
+      "B": 16032,
+      "materials": 238,
+      "populations": 4,
+      "season_counts": {
+        "2019": 160,
+        "2020": 78
+      },
+      "temperature_counts": {
+        "undef": 4120
+      }
+    },
+    {
+      "A": 16032,
+      "B": 16041,
+      "materials": 238,
+      "populations": 5,
+      "season_counts": {
+        "2019": 160,
+        "2020": 78
+      },
+      "temperature_counts": {
+        "undef": 3840
+      }
+    },
+    {
+      "A": 16032,
+      "B": 18044,
+      "materials": 232,
+      "populations": 4,
+      "season_counts": {
+        "2020": 98,
+        "2019": 80,
+        "2018": 54
+      },
+      "temperature_counts": {
+        "undef": 3660
+      }
+    },
+    {
+      "A": 15027,
+      "B": 18030,
+      "materials": 227,
+      "populations": 5,
+      "season_counts": {
+        "2018": 112,
+        "2019": 79,
+        "2020": 36
+      },
+      "temperature_counts": {
+        "undef": 3369
+      }
+    },
+    {
+      "A": 16041,
+      "B": 17052,
+      "materials": 226,
+      "populations": 6,
+      "season_counts": {
+        "2017": 166,
+        "2020": 60
+      },
+      "temperature_counts": {
+        "undef": 5060
+      }
+    },
+    {
+      "A": 14002,
+      "B": 15027,
+      "materials": 223,
+      "populations": 6,
+      "season_counts": {
+        "2018": 113,
+        "2017": 110
+      },
+      "temperature_counts": {
+        "undef": 4639
+      }
+    },
+    {
+      "A": 14002,
+      "B": 15016,
+      "materials": 222,
+      "populations": 6,
+      "season_counts": {
+        "2018": 113,
+        "2017": 109
+      },
+      "temperature_counts": {
+        "undef": 4624
+      }
+    },
+    {
+      "A": 15027,
+      "B": 15038,
+      "materials": 222,
+      "populations": 6,
+      "season_counts": {
+        "2018": 112,
+        "2017": 110
+      },
+      "temperature_counts": {
+        "undef": 4627
+      }
+    },
+    {
+      "A": 15016,
+      "B": 18007,
+      "materials": 210,
+      "populations": 5,
+      "season_counts": {
+        "2018": 110,
+        "2020": 100
+      },
+      "temperature_counts": {
+        "undef": 3916
+      }
+    },
+    {
+      "A": 15014,
+      "B": 15028,
+      "materials": 207,
+      "populations": 5,
+      "season_counts": {
+        "2015": 126,
+        "2016": 45,
+        "2020": 36
+      },
+      "temperature_counts": {
+        "mid": 1500,
+        "high": 1500,
+        "low": 940,
+        "undef": 864
+      }
+    },
+    {
+      "A": 14002,
+      "B": 16033,
+      "materials": 206,
+      "populations": 5,
+      "season_counts": {
+        "2017": 206
+      },
+      "temperature_counts": {
+        "undef": 4464
+      }
+    },
+    {
+      "A": 15014,
+      "B": 15026,
+      "materials": 202,
+      "populations": 5,
+      "season_counts": {
+        "2015": 160,
+        "2019": 42
+      },
+      "temperature_counts": {
+        "mid": 2000,
+        "high": 1999,
+        "low": 1440,
+        "undef": 336
+      }
+    },
+    {
+      "A": 15023,
+      "B": 15026,
+      "materials": 202,
+      "populations": 5,
+      "season_counts": {
+        "2015": 160,
+        "2019": 42
+      },
+      "temperature_counts": {
+        "mid": 2000,
+        "high": 1999,
+        "low": 1440,
+        "undef": 336
+      }
+    },
+    {
+      "A": 15013,
+      "B": 16041,
+      "materials": 200,
+      "populations": 3,
+      "season_counts": {
+        "2019": 160,
+        "2020": 40
+      },
+      "temperature_counts": {
+        "undef": 3516
+      }
+    },
+    {
+      "A": 15013,
+      "B": 17033,
+      "materials": 199,
+      "populations": 3,
+      "season_counts": {
+        "2019": 160,
+        "2020": 39
+      },
+      "temperature_counts": {
+        "undef": 3499
+      }
+    },
+    {
+      "A": 17033,
+      "B": 18007,
+      "materials": 199,
+      "populations": 3,
+      "season_counts": {
+        "2019": 160,
+        "2020": 39
+      },
+      "temperature_counts": {
+        "undef": 3499
+      }
+    },
+    {
+      "A": 16032,
+      "B": 17033,
+      "materials": 198,
+      "populations": 3,
+      "season_counts": {
+        "2019": 160,
+        "2020": 38
+      },
+      "temperature_counts": {
+        "undef": 3480
+      }
+    },
+    {
+      "A": 15013,
+      "B": 15016,
+      "materials": 184,
+      "populations": 4,
+      "season_counts": {
+        "2016": 104,
+        "2020": 80
+      },
+      "temperature_counts": {
+        "undef": 2476
+      }
+    },
+    {
+      "A": 15015,
+      "B": 15027,
+      "materials": 184,
+      "populations": 5,
+      "season_counts": {
+        "2017": 110,
+        "2018": 74
+      },
+      "temperature_counts": {
+        "undef": 3847
+      }
+    },
+    {
+      "A": 15015,
+      "B": 15016,
+      "materials": 183,
+      "populations": 5,
+      "season_counts": {
+        "2017": 109,
+        "2018": 74
+      },
+      "temperature_counts": {
+        "undef": 3832
+      }
+    },
+    {
+      "A": 15006,
+      "B": 15028,
+      "materials": 171,
+      "populations": 4,
+      "season_counts": {
+        "2015": 126,
+        "2016": 45
+      },
+      "temperature_counts": {
+        "mid": 1500,
+        "high": 1500,
+        "low": 940,
+        "undef": 360
+      }
+    },
+    {
+      "A": 15016,
+      "B": 15028,
+      "materials": 171,
+      "populations": 4,
+      "season_counts": {
+        "2015": 126,
+        "2016": 45
+      },
+      "temperature_counts": {
+        "mid": 1500,
+        "high": 1500,
+        "low": 940,
+        "undef": 360
+      }
+    },
+    {
+      "A": 14002,
+      "B": 15029,
+      "materials": 166,
+      "populations": 4,
+      "season_counts": {
+        "2017": 166
+      },
+      "temperature_counts": {
+        "undef": 3984
+      }
+    },
+    {
+      "A": 15014,
+      "B": 16033,
+      "materials": 166,
+      "populations": 4,
+      "season_counts": {
+        "2017": 166
+      },
+      "temperature_counts": {
+        "undef": 3984
+      }
+    },
+    {
+      "A": 15015,
+      "B": 15029,
+      "materials": 166,
+      "populations": 4,
+      "season_counts": {
+        "2017": 166
+      },
+      "temperature_counts": {
+        "undef": 3984
+      }
+    },
+    {
+      "A": 15015,
+      "B": 16033,
+      "materials": 166,
+      "populations": 4,
+      "season_counts": {
+        "2017": 166
+      },
+      "temperature_counts": {
+        "undef": 3984
+      }
+    },
+    {
+      "A": 15015,
+      "B": 17052,
+      "materials": 166,
+      "populations": 4,
+      "season_counts": {
+        "2017": 166
+      },
+      "temperature_counts": {
+        "undef": 3984
+      }
+    },
+    {
+      "A": 15029,
+      "B": 15038,
+      "materials": 166,
+      "populations": 4,
+      "season_counts": {
+        "2017": 166
+      },
+      "temperature_counts": {
+        "undef": 3984
+      }
+    },
+    {
+      "A": 15029,
+      "B": 16033,
+      "materials": 166,
+      "populations": 4,
+      "season_counts": {
+        "2017": 166
+      },
+      "temperature_counts": {
+        "undef": 3984
+      }
+    },
+    {
+      "A": 15029,
+      "B": 17040,
+      "materials": 166,
+      "populations": 4,
+      "season_counts": {
+        "2017": 166
+      },
+      "temperature_counts": {
+        "undef": 3984
+      }
+    },
+    {
+      "A": 15029,
+      "B": 17052,
+      "materials": 166,
+      "populations": 4,
+      "season_counts": {
+        "2017": 166
+      },
+      "temperature_counts": {
+        "undef": 3984
+      }
+    },
+    {
+      "A": 15029,
+      "B": 30004,
+      "materials": 166,
+      "populations": 4,
+      "season_counts": {
+        "2017": 166
+      },
+      "temperature_counts": {
+        "undef": 3984
+      }
+    },
+    {
+      "A": 15038,
+      "B": 16033,
+      "materials": 166,
+      "populations": 4,
+      "season_counts": {
+        "2017": 166
+      },
+      "temperature_counts": {
+        "undef": 3984
+      }
+    },
+    {
+      "A": 15038,
+      "B": 17052,
+      "materials": 166,
+      "populations": 4,
+      "season_counts": {
+        "2017": 166
+      },
+      "temperature_counts": {
+        "undef": 3984
+      }
+    },
+    {
+      "A": 16033,
+      "B": 16041,
+      "materials": 166,
+      "populations": 4,
+      "season_counts": {
+        "2017": 166
+      },
+      "temperature_counts": {
+        "undef": 3984
+      }
+    },
+    {
+      "A": 16033,
+      "B": 17040,
+      "materials": 166,
+      "populations": 4,
+      "season_counts": {
+        "2017": 166
+      },
+      "temperature_counts": {
+        "undef": 3984
+      }
+    },
+    {
+      "A": 17040,
+      "B": 30004,
+      "materials": 166,
+      "populations": 4,
+      "season_counts": {
+        "2017": 166
+      },
+      "temperature_counts": {
+        "undef": 3984
+      }
+    },
+    {
+      "A": 15006,
+      "B": 15025,
+      "materials": 160,
+      "populations": 2,
+      "season_counts": {
+        "2019": 160
+      },
+      "temperature_counts": {
+        "undef": 2720
+      }
+    },
+    {
+      "A": 15006,
+      "B": 15026,
+      "materials": 160,
+      "populations": 4,
+      "season_counts": {
+        "2015": 160
+      },
+      "temperature_counts": {
+        "mid": 2000,
+        "high": 1999,
+        "low": 1440
+      }
+    },
+    {
+      "A": 15006,
+      "B": 16032,
+      "materials": 160,
+      "populations": 2,
+      "season_counts": {
+        "2019": 160
+      },
+      "temperature_counts": {
+        "undef": 2720
+      }
+    },
+    {
+      "A": 15006,
+      "B": 18007,
+      "materials": 160,
+      "populations": 2,
+      "season_counts": {
+        "2019": 160
+      },
+      "temperature_counts": {
+        "undef": 2720
+      }
+    },
+    {
+      "A": 15013,
+      "B": 18044,
+      "materials": 160,
+      "populations": 3,
+      "season_counts": {
+        "2019": 80,
+        "2020": 80
+      },
+      "temperature_counts": {
+        "undef": 2876
+      }
+    },
+    {
+      "A": 15016,
+      "B": 15026,
+      "materials": 160,
+      "populations": 4,
+      "season_counts": {
+        "2015": 160
+      },
+      "temperature_counts": {
+        "mid": 2000,
+        "high": 1999,
+        "low": 1440
+      }
+    },
+    {
+      "A": 15023,
+      "B": 16048,
+      "materials": 160,
+      "populations": 4,
+      "season_counts": {
+        "2018": 160
+      },
+      "temperature_counts": {
+        "undef": 640
+      }
+    },
+    {
+      "A": 15025,
+      "B": 18044,
+      "materials": 160,
+      "populations": 3,
+      "season_counts": {
+        "2019": 80,
+        "2020": 80
+      },
+      "temperature_counts": {
+        "undef": 2876
+      }
+    },
+    {
+      "A": 15026,
+      "B": 15027,
+      "materials": 160,
+      "populations": 4,
+      "season_counts": {
+        "2015": 160
+      },
+      "temperature_counts": {
+        "mid": 2000,
+        "high": 1999,
+        "low": 1440
+      }
+    },
+    {
+      "A": 15027,
+      "B": 18007,
+      "materials": 146,
+      "populations": 4,
+      "season_counts": {
+        "2018": 110,
+        "2020": 36
+      },
+      "temperature_counts": {
+        "undef": 2704
+      }
+    },
+    {
+      "A": 18007,
+      "B": 18030,
+      "materials": 146,
+      "populations": 4,
+      "season_counts": {
+        "2018": 110,
+        "2020": 36
+      },
+      "temperature_counts": {
+        "undef": 2704
+      }
+    },
+    {
+      "A": 15006,
+      "B": 30000,
+      "materials": 144,
+      "populations": 3,
+      "season_counts": {
+        "2016": 144
+      },
+      "temperature_counts": {
+        "undef": 1440
+      }
+    },
+    {
+      "A": 15014,
+      "B": 30000,
+      "materials": 144,
+      "populations": 3,
+      "season_counts": {
+        "2016": 144
+      },
+      "temperature_counts": {
+        "undef": 1440
+      }
+    },
+    {
+      "A": 15016,
+      "B": 30000,
+      "materials": 144,
+      "populations": 3,
+      "season_counts": {
+        "2016": 144
+      },
+      "temperature_counts": {
+        "undef": 1440
+      }
+    },
+    {
+      "A": 15014,
+      "B": 17057,
+      "materials": 134,
+      "populations": 3,
+      "season_counts": {
+        "2018": 134
+      },
+      "temperature_counts": {
+        "undef": 1180
+      }
+    },
+    {
+      "A": 16032,
+      "B": 17057,
+      "materials": 134,
+      "populations": 3,
+      "season_counts": {
+        "2018": 134
+      },
+      "temperature_counts": {
+        "undef": 1180
+      }
+    },
+    {
+      "A": 17057,
+      "B": 18007,
+      "materials": 134,
+      "populations": 3,
+      "season_counts": {
+        "2018": 134
+      },
+      "temperature_counts": {
+        "undef": 1180
+      }
+    },
+    {
+      "A": 15025,
+      "B": 18030,
+      "materials": 120,
+      "populations": 3,
+      "season_counts": {
+        "2018": 120
+      },
+      "temperature_counts": {
+        "undef": 1163
+      }
+    },
+    {
+      "A": 15025,
+      "B": 17057,
+      "materials": 119,
+      "populations": 3,
+      "season_counts": {
+        "2018": 119
+      },
+      "temperature_counts": {
+        "undef": 1158
+      }
+    },
+    {
+      "A": 17033,
+      "B": 18044,
+      "materials": 119,
+      "populations": 2,
+      "season_counts": {
+        "2019": 80,
+        "2020": 39
+      },
+      "temperature_counts": {
+        "undef": 2219
+      }
+    },
+    {
+      "A": 17057,
+      "B": 18030,
+      "materials": 119,
+      "populations": 3,
+      "season_counts": {
+        "2018": 119
+      },
+      "temperature_counts": {
+        "undef": 1158
+      }
+    },
+    {
+      "A": 16041,
+      "B": 17057,
+      "materials": 117,
+      "populations": 3,
+      "season_counts": {
+        "2018": 117
+      },
+      "temperature_counts": {
+        "undef": 1146
+      }
+    },
+    {
+      "A": 15027,
+      "B": 15028,
+      "materials": 116,
+      "populations": 3,
+      "season_counts": {
+        "2015": 80,
+        "2020": 36
+      },
+      "temperature_counts": {
+        "mid": 1040,
+        "high": 1040,
+        "undef": 504,
+        "low": 480
+      }
+    },
+    {
+      "A": 15027,
+      "B": 18044,
+      "materials": 115,
+      "populations": 2,
+      "season_counts": {
+        "2019": 79,
+        "2020": 36
+      },
+      "temperature_counts": {
+        "undef": 1136
+      }
+    },
+    {
+      "A": 18030,
+      "B": 18044,
+      "materials": 115,
+      "populations": 2,
+      "season_counts": {
+        "2019": 79,
+        "2020": 36
+      },
+      "temperature_counts": {
+        "undef": 1136
+      }
+    },
+    {
+      "A": 14002,
+      "B": 18030,
+      "materials": 112,
+      "populations": 3,
+      "season_counts": {
+        "2018": 112
+      },
+      "temperature_counts": {
+        "undef": 2233
+      }
+    },
+    {
+      "A": 15016,
+      "B": 18030,
+      "materials": 112,
+      "populations": 3,
+      "season_counts": {
+        "2018": 112
+      },
+      "temperature_counts": {
+        "undef": 2233
+      }
+    },
+    {
+      "A": 15023,
+      "B": 18030,
+      "materials": 112,
+      "populations": 3,
+      "season_counts": {
+        "2018": 112
+      },
+      "temperature_counts": {
+        "undef": 2233
+      }
+    },
+    {
+      "A": 15038,
+      "B": 18030,
+      "materials": 112,
+      "populations": 3,
+      "season_counts": {
+        "2018": 112
+      },
+      "temperature_counts": {
+        "undef": 2233
+      }
+    },
+    {
+      "A": 14002,
+      "B": 18007,
+      "materials": 110,
+      "populations": 3,
+      "season_counts": {
+        "2018": 110
+      },
+      "temperature_counts": {
+        "undef": 2200
+      }
+    },
+    {
+      "A": 14002,
+      "B": 18022,
+      "materials": 110,
+      "populations": 3,
+      "season_counts": {
+        "2018": 110
+      },
+      "temperature_counts": {
+        "undef": 2200
+      }
+    },
+    {
+      "A": 15016,
+      "B": 18022,
+      "materials": 110,
+      "populations": 3,
+      "season_counts": {
+        "2018": 110
+      },
+      "temperature_counts": {
+        "undef": 2200
+      }
+    },
+    {
+      "A": 15023,
+      "B": 18007,
+      "materials": 110,
+      "populations": 3,
+      "season_counts": {
+        "2018": 110
+      },
+      "temperature_counts": {
+        "undef": 2200
+      }
+    },
+    {
+      "A": 15023,
+      "B": 18022,
+      "materials": 110,
+      "populations": 3,
+      "season_counts": {
+        "2018": 110
+      },
+      "temperature_counts": {
+        "undef": 2200
+      }
+    },
+    {
+      "A": 15027,
+      "B": 18022,
+      "materials": 110,
+      "populations": 3,
+      "season_counts": {
+        "2018": 110
+      },
+      "temperature_counts": {
+        "undef": 2200
+      }
+    },
+    {
+      "A": 15038,
+      "B": 18007,
+      "materials": 110,
+      "populations": 3,
+      "season_counts": {
+        "2018": 110
+      },
+      "temperature_counts": {
+        "undef": 2200
+      }
+    },
+    {
+      "A": 15038,
+      "B": 18022,
+      "materials": 110,
+      "populations": 3,
+      "season_counts": {
+        "2018": 110
+      },
+      "temperature_counts": {
+        "undef": 2200
+      }
+    },
+    {
+      "A": 16041,
+      "B": 18022,
+      "materials": 110,
+      "populations": 3,
+      "season_counts": {
+        "2018": 110
+      },
+      "temperature_counts": {
+        "undef": 2200
+      }
+    },
+    {
+      "A": 18007,
+      "B": 18022,
+      "materials": 110,
+      "populations": 3,
+      "season_counts": {
+        "2018": 110
+      },
+      "temperature_counts": {
+        "undef": 2200
+      }
+    },
+    {
+      "A": 18022,
+      "B": 18030,
+      "materials": 110,
+      "populations": 3,
+      "season_counts": {
+        "2018": 110
+      },
+      "temperature_counts": {
+        "undef": 2200
+      }
+    },
+    {
+      "A": 14002,
+      "B": 17033,
+      "materials": 108,
+      "populations": 3,
+      "season_counts": {
+        "2017": 108
+      },
+      "temperature_counts": {
+        "undef": 2361
+      }
+    },
+    {
+      "A": 15015,
+      "B": 17033,
+      "materials": 108,
+      "populations": 3,
+      "season_counts": {
+        "2017": 108
+      },
+      "temperature_counts": {
+        "undef": 2361
+      }
+    },
+    {
+      "A": 15023,
+      "B": 17033,
+      "materials": 108,
+      "populations": 3,
+      "season_counts": {
+        "2017": 108
+      },
+      "temperature_counts": {
+        "undef": 2361
+      }
+    },
+    {
+      "A": 15027,
+      "B": 17033,
+      "materials": 108,
+      "populations": 3,
+      "season_counts": {
+        "2017": 108
+      },
+      "temperature_counts": {
+        "undef": 2361
+      }
+    },
+    {
+      "A": 15038,
+      "B": 17033,
+      "materials": 108,
+      "populations": 3,
+      "season_counts": {
+        "2017": 108
+      },
+      "temperature_counts": {
+        "undef": 2361
+      }
+    },
+    {
+      "A": 15013,
+      "B": 30000,
+      "materials": 104,
+      "populations": 2,
+      "season_counts": {
+        "2016": 104
+      },
+      "temperature_counts": {
+        "undef": 1040
+      }
+    },
+    {
+      "A": 15027,
+      "B": 17040,
+      "materials": 103,
+      "populations": 3,
+      "season_counts": {
+        "2017": 103
+      },
+      "temperature_counts": {
+        "undef": 2254
+      }
+    },
+    {
+      "A": 15016,
+      "B": 17040,
+      "materials": 102,
+      "populations": 3,
+      "season_counts": {
+        "2017": 102
+      },
+      "temperature_counts": {
+        "undef": 2239
+      }
+    },
+    {
+      "A": 17033,
+      "B": 17057,
+      "materials": 102,
+      "populations": 3,
+      "season_counts": {
+        "2018": 102
+      },
+      "temperature_counts": {
+        "undef": 1020
+      }
+    },
+    {
+      "A": 17033,
+      "B": 18030,
+      "materials": 102,
+      "populations": 3,
+      "season_counts": {
+        "2018": 102
+      },
+      "temperature_counts": {
+        "undef": 1020
+      }
+    },
+    {
+      "A": 17033,
+      "B": 17040,
+      "materials": 101,
+      "populations": 3,
+      "season_counts": {
+        "2017": 101
+      },
+      "temperature_counts": {
+        "undef": 2221
+      }
+    },
+    {
+      "A": 15016,
+      "B": 17052,
+      "materials": 100,
+      "populations": 2,
+      "season_counts": {
+        "2020": 100
+      },
+      "temperature_counts": {
+        "undef": 1716
+      }
+    },
+    {
+      "A": 15016,
+      "B": 18044,
+      "materials": 100,
+      "populations": 2,
+      "season_counts": {
+        "2020": 100
+      },
+      "temperature_counts": {
+        "undef": 1716
+      }
+    },
+    {
+      "A": 17052,
+      "B": 18007,
+      "materials": 100,
+      "populations": 2,
+      "season_counts": {
+        "2020": 100
+      },
+      "temperature_counts": {
+        "undef": 1716
+      }
+    },
+    {
+      "A": 17052,
+      "B": 18044,
+      "materials": 100,
+      "populations": 2,
+      "season_counts": {
+        "2020": 100
+      },
+      "temperature_counts": {
+        "undef": 1716
+      }
+    }
+  ]
+}

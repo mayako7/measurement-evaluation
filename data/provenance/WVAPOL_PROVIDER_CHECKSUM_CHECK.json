@@ -1,0 +1,29 @@
+{
+  "version": "2.1",
+  "files": [
+    {
+      "file": "01_Phenotyping_traits.csv",
+      "provider_md5": "0e38a03f41226ad7529e0c1b77ba2812",
+      "actual_md5": "0e38a03f41226ad7529e0c1b77ba2812",
+      "match": true
+    },
+    {
+      "file": "02_Design_Greenhouse_experiment.csv",
+      "provider_md5": "c6194c5481be2fa55dccfbb2b9307e44",
+      "actual_md5": "c6194c5481be2fa55dccfbb2b9307e44",
+      "match": true
+    },
+    {
+      "file": "12_Raw_MicroNIR_spectra.csv",
+      "provider_md5": "473eb2a4e26397771e8934110bcda165",
+      "actual_md5": "473eb2a4e26397771e8934110bcda165",
+      "match": true
+    },
+    {
+      "file": "13_Raw_NeoSpectra_spectra.csv",
+      "provider_md5": "cedfb6c812d70453e4efffc15f249b9b",
+      "actual_md5": "cedfb6c812d70453e4efffc15f249b9b",
+      "match": true
+    }
+  ]
+}

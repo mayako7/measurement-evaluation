@@ -1,0 +1,4 @@
+cohort,year,role,unique_fruits
+instrument_high,2015,fit/select,503
+instrument_high,2017,held-out,212
+temperature_15006,2018,held-out,

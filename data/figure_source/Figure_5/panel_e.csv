@@ -1,0 +1,5 @@
+label,value,lo,hi,state,key,declared_difference,unit
+Q1 ref,39.5,39.5,39.5,point_only,blue,5,mg per 3-cm-diameter disc
+Q1 pred,43.623324294615998,18.998513890388598,68.248134698843401,point_only,purple,5,mg per 3-cm-diameter disc
+Q2 ref,13.51,13.51,13.51,point_only,blue,5,mg per 3-cm-diameter disc
+Q2 pred,27.195369979219802,2.0924289626669008,52.298310995772702,point_only,purple,5,mg per 3-cm-diameter disc

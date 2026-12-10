@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "measurement-audit"
+version = "1.0.0"
+description = "Information-matched controls and reliability analysis for measurement evaluation"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.12,<3.13"
+dependencies = ["numpy==2.3.5", "pandas==3.0.1", "scipy==1.15.3", "scikit-learn==1.6.1", "joblib==1.5.2", "threadpoolctl==3.6.0"]
+
+[project.optional-dependencies]
+figures = ["matplotlib==3.10.8"]
+
+[tool.setuptools]
+packages = ["measurement_audit"]

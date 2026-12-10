@@ -1,0 +1,58 @@
+[
+  {
+    "provider_repository": "chlange/RamanSpectraBioprocessAnalystesAnton532",
+    "license": "cc-by-4.0",
+    "evidence_url": "https://huggingface.co/datasets/chlange/RamanSpectraBioprocessAnalystesAnton532",
+    "access_date": "2026-12-10",
+    "verification": "license field read on primary provider page with web tool; API attempt timed out; no historical commit inferred"
+  },
+  {
+    "provider_repository": "chlange/RamanSpectraBioprocessAnalystesAnton785",
+    "license": "cc-by-4.0",
+    "evidence_url": "https://huggingface.co/datasets/chlange/RamanSpectraBioprocessAnalystesAnton785",
+    "access_date": "2026-12-10",
+    "verification": "license field read on primary provider page with web tool; API attempt timed out; no historical commit inferred"
+  },
+  {
+    "provider_repository": "chlange/RamanSpectraBioprocessAnalystesMetrohm",
+    "license": "cc-by-4.0",
+    "evidence_url": "https://huggingface.co/datasets/chlange/RamanSpectraBioprocessAnalystesMetrohm",
+    "access_date": "2026-12-10",
+    "verification": "license field read on primary provider page with web tool; API attempt timed out; no historical commit inferred"
+  },
+  {
+    "provider_repository": "chlange/RamanSpectraBioprocessAnalystesMettlerToledo",
+    "license": "cc-by-4.0",
+    "evidence_url": "https://huggingface.co/datasets/chlange/RamanSpectraBioprocessAnalystesMettlerToledo",
+    "access_date": "2026-12-10",
+    "verification": "license field read on primary provider page with web tool; API attempt timed out; no historical commit inferred"
+  },
+  {
+    "provider_repository": "chlange/RamanSpectraBioprocessAnalystesTec5",
+    "license": "cc-by-4.0",
+    "evidence_url": "https://huggingface.co/datasets/chlange/RamanSpectraBioprocessAnalystesTec5",
+    "access_date": "2026-12-10",
+    "verification": "license field read on primary provider page with web tool; API attempt timed out; no historical commit inferred"
+  },
+  {
+    "provider_repository": "chlange/RamanSpectraBioprocessAnalystesTornado",
+    "license": "cc-by-4.0",
+    "evidence_url": "https://huggingface.co/datasets/chlange/RamanSpectraBioprocessAnalystesTornado",
+    "access_date": "2026-12-10",
+    "verification": "license field read on primary provider page with web tool; API attempt timed out; no historical commit inferred"
+  },
+  {
+    "provider_repository": "chlange/RamanSpectraBioprocessAnalystesKaiser",
+    "license": "cc-by-4.0",
+    "evidence_url": "https://huggingface.co/datasets/chlange/RamanSpectraBioprocessAnalystesKaiser",
+    "access_date": "2026-12-10",
+    "verification": "license field read on primary provider page with web tool; API attempt timed out; no historical commit inferred"
+  },
+  {
+    "provider_repository": "chlange/RamanSpectraBioprocessAnalystesTimegate",
+    "license": "cc-by-4.0",
+    "evidence_url": "https://huggingface.co/datasets/chlange/RamanSpectraBioprocessAnalystesTimegate/blob/main/README.md",
+    "access_date": "2026-12-10",
+    "verification": "license field read on primary provider page with web tool; API attempt timed out; no historical commit inferred"
+  }
+]

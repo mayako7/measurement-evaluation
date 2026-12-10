@@ -1,0 +1,41 @@
+{
+ "objective":"Write a complete new scientific manuscript and complete the three user-approved computational strengthening analyses",
+ "timing":"Retrospective extension of the completed2026-11-26 program; protocol fixed before these new outcomes, not a prospective preregistration",
+ "source":"../MEASUREMENT_RELIABILITY_EXPANSION_2026-11-26; frozen accepted results only, including Wheat850-1048nm correction",
+ "S1_matching_baselines":{
+  "scope":"All four reliability datasets, all3 model budgets and3 calibration fractions in the primary5 folds. Fixed source/target scalar heads; mixed-condition and adaptive queries marked outside published scalar-ordering guarantees.",
+  "methods":["LeeRen_Bonferroni","LeeRen_Partition","LeeRen_eBH_raw","LeeRen_eBH_consistent","LeeRen_UeBH_consistent","pBH_diagnostic_no_guarantee"],
+  "implementation":"Paper equations9,13,14,17 and Algorithms1-3; independently implement literal definitions and optimized implementation. Verify on brute-force examples, deterministic tied scores and known-truth Monte Carlo before real-data interpretation.",
+  "FDR_levels":[0.05,0.1,0.2],"batch_sizes":[5,10,"all_test_units"],
+  "randomized_UeBH":"One shared independent uniform per batch, averaged over64 fixed draws; retain U-specific outputs and report variability, not a favorable draw. Exact expectation over U may additionally be computed from eBH change points.",
+  "matched_guarantees":"FWER methods compared with simultaneous individual-family bounds using alpha/m and pair-family Bonferroni. FDR methods compared with each other; accepted-pair risk and marginal intervals shown separately, not ranked as identical guarantees. No adaptation of published theorems to mixed-condition queries is silently assumed."
+ },
+ "S2_scientific_decisions":{
+  "systems":["WHEAT","WVAPOL"],"models":["ridge10","ridge_cv6","ridge_exact"],"seeds":[20261126,20261127,20261128,20261129,20261130],
+  "queries":["reference_mean","target_mean","condition_swap"],
+  "primary":"Cross-validated Ridge,50% calibration, fixed condition_swap; all remaining configurations retained as sensitivity",
+  "units":{"protein":"protein percentage points","LMA":"mg/cm2","WQ":"mg water per leaf disc"},
+  "difference_grids":{"protein":[0,0.05,0.1,0.14,0.2,0.3,0.5,1],"LMA":[0,0.1,0.25,0.5,0.75,1],"WQ":[0,0.5,1,2,5,10]},
+  "reference_error_bounds":{"protein":[0,0.025,0.05,0.1,0.2],"LMA":[0,0.025,0.05,0.1,0.25],"WQ":[0,0.25,0.5,1,2]},
+  "interpretation":"Units/trait definitions verified in original data papers. Grids are declared illustrative sensitivity scenarios, not validated biological significance or detection limits. Explicitly audit whether sources supply a defensible reference-error bound; do not invent one.0.14proteinpp is an inherited evaluation threshold, not established physical resolution.",
+  "intervals":"Convert each fit's scales to raw units using its stored y_mean/y_sd. Expand pair intervals by2u for a uniform per-reference error boundu. Report certainty about stored references separately from sensitivity to bounded physical-reference error.",
+  "conditional_risk":"At each delta/u, count a calibration pair as potentially wrong unless signed stored-reference difference exceeds delta+2u. Use disjoint unit pairs and seven fixed margins with exact binomial upper bounds; never count overlapping test pairs as independent trials.",
+  "objects":"Label-independent representative leaf per cultivar and all held-out material pairs; emit traceable IDs, conditions, raw differences, predictions, radii and conclusions. Representative figures selected by declared median-absolute-reference-difference rule within reported outcome class; label retrospective visualization."
+ },
+ "S3_pipeline_uncertainty":{
+  "full_refit_repetitions":60,"seed_start":2026112600,
+  "reliability":"Each repetition independently assigns material/cultivar units40% fitting,40% calibration,20% test, rounded via20% test then half remaining calibration. Refit all scaling/PCA, three-fold regularization selection and prediction heads. Recalibrate intervals and accepted-pair risk. All four datasets and all targets; retain all model controls. No unit crosses roles.",
+  "acquisition":"Each repetition assigns material units80% training/20% testing. Refit PCA, six-candidate inner-CV and fixed Ridge, and derive CV_E2/CV_RMSE policies solely from training diagnostics. All Raman42,LIBS56,Sugarcane6 contexts, all targets,32 fixed technical scan plans. No new learned-selector search.",
+  "uncertainty_scope":"These are full-pipeline repeated-subdivision stability distributions on the same cohorts, not independent studies or unconditional population95%confidence intervals. Report availability, median,10%-90%range, extrema and every repetition, including undefined directional endpoints.",
+  "bootstrap_repair":"Separately recompute fixed-fit paired-material bootstrap with5000draws. Preserve original equal-fold E2 and its undefined rate; add explicitly distinct pair-count-weighted across-fold E2, averaged equally over declared task/context cells. Never silently drop folds or call changed weighting the same estimand. Report every undefined draw. Neither fixed-fit bootstrap nor repeated partitions is mislabeled as covering model-selection/population uncertainty.",
+  "primary_effects":["CV_E2 policy vs each fixed action within each physical system","Sugarcane switch-minus-repeat sign under fixed vs CV regularization","marginal coverage vs certification and accepted-error in Raman","Wheat/WvaPol usable decision fractions vs independent calibration budgets"],
+  "failure":"Retain negative/undefined/non-certifying results; no selection of favorable partitions or training models based on new test results."
+ },
+ "manuscript":{
+  "language":"English scholarly main manuscript; Chinese decision note",
+  "deliverables":["Complete editable DOCX and visually verified PDF","Full methods, references, figure legends and limitations","Main scientific figures and source tables","Supplement with all strengthening results and audit","Runnable scripts and exact provenance","Requirement-by-requirement completion audit"],
+  "claims":"Empirical comparison-reliability/resource study. Existing conformal/order-risk tools credited. No new universal theorem, physical-truth guarantee, prospective acquisition efficacy or NCS acceptance claim.",
+  "metadata":"Do not fabricate author names, affiliations, funding, contributions or repository DOI. Unresolved administrative metadata kept in a separate author checklist rather than fake manuscript facts."
+ },
+ "protection":"Original completed expansion and manuscript archives read-only. New outputs only here; full scientific sources fingerprinted."
+}

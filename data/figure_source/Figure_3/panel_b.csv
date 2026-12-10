@@ -1,0 +1,5 @@
+cohort,representation,A,B,setting,test_year,advantage_pp
+instrument_high,original,15006_high,15016_high,CV_WIDE,2017,0.072778226307301797
+instrument_high,original,15016_high,15006_high,CV_WIDE,2017,-0.55447304682649801
+instrument_high,pc_unit_variance,15006_high,15016_high,CV_WIDE,2017,1.6457582908954935
+instrument_high,pc_unit_variance,15016_high,15006_high,CV_WIDE,2017,-0.59619922990929997

@@ -1,0 +1,133 @@
+{
+  "status": "PASS",
+  "validation_date": "2026-12-10",
+  "platform": "Windows x86-64 / Python 3.12.16",
+  "installation": "New independent venv, system site packages disabled, ordinary installed wheel, Python -I for scientific CLI commands.",
+  "checks": [
+    {
+      "check": "verify_small",
+      "status": "PASS",
+      "seconds": 8.375,
+      "exit_code": 0
+    },
+    {
+      "check": "real_data_demo",
+      "status": "PASS",
+      "seconds": 4.672,
+      "exit_code": 0
+    },
+    {
+      "check": "six_system_replay",
+      "status": "PASS",
+      "seconds": 3.062,
+      "exit_code": 0
+    },
+    {
+      "check": "install_separate_data",
+      "status": "PASS",
+      "seconds": 5.375,
+      "exit_code": 0
+    },
+    {
+      "check": "verify_full",
+      "status": "PASS",
+      "seconds": 3.766,
+      "exit_code": 0
+    },
+    {
+      "check": "compile_supported_code",
+      "status": "PASS",
+      "seconds": 0.25,
+      "exit_code": 0
+    },
+    {
+      "check": "reject_unlisted_archive_entries",
+      "status": "PASS"
+    },
+    {
+      "check": "native_archive_crc_LIBS_RELEASED_INPUTS",
+      "status": "PASS"
+    },
+    {
+      "check": "native_archive_crc_MANGO_RELEASED_INPUTS",
+      "status": "PASS"
+    },
+    {
+      "check": "native_archive_crc_RAMAN_RELEASED_INPUTS",
+      "status": "PASS"
+    },
+    {
+      "check": "native_archive_crc_SUGARCANE_RELEASED_INPUTS",
+      "status": "PASS"
+    },
+    {
+      "check": "native_archive_crc_WVAPOL_RELEASED_INPUTS",
+      "status": "PASS"
+    }
+  ],
+  "unchanged_numerical_engines": [
+    {
+      "module": "__init__.py",
+      "sha256": "f8bd8c28f9c97d1cba63d4d1ff8f3a984ed5e88830ad7a6a861b5667850de71d",
+      "identical_to_complete_validated_engine": true
+    },
+    {
+      "module": "__main__.py",
+      "sha256": "cf7390a2508a0fcad4777a4a629fc5212ab655cb45845975995f835676a834e3",
+      "identical_to_complete_validated_engine": true
+    },
+    {
+      "module": "aggregate.py",
+      "sha256": "6bdd1b141c63287b8595b1fc4907cd9f9f93c30ea1a75b5a8d1586fb26805a15",
+      "identical_to_complete_validated_engine": true
+    },
+    {
+      "module": "core.py",
+      "sha256": "9062f56409557e96e1b20215a8a5ec66140ec57b175d629f244af69139453e49",
+      "identical_to_complete_validated_engine": true
+    },
+    {
+      "module": "inference.py",
+      "sha256": "1e3a247cea57261e3060229d606e629355022ebf1be358a63661e7b311e0c9d9",
+      "identical_to_complete_validated_engine": true
+    },
+    {
+      "module": "io.py",
+      "sha256": "a8495f58df5d5ea649f638f9d1a2adf346475526b8dd43b64314ba476f07a087",
+      "identical_to_complete_validated_engine": true
+    },
+    {
+      "module": "linkage.py",
+      "sha256": "cf14756a134a3ad82fca7b886cb6f26f98ac42ebab4911041732481573f080b4",
+      "identical_to_complete_validated_engine": true
+    },
+    {
+      "module": "nonlinear.py",
+      "sha256": "23b7a42cc2d9df647eedf62cc83c68768e1e418621007da782d0de799f0bde62",
+      "identical_to_complete_validated_engine": true
+    },
+    {
+      "module": "ordering.py",
+      "sha256": "ac3289313097f9f1110aa4ab91eb47d1129b18ebc7ba907bc8590d57e5b40b7f",
+      "identical_to_complete_validated_engine": true
+    }
+  ],
+  "full_refits": "Not rerun for packaging. Complete validated 2026-12-08 runs are documented separately; engines listed above are byte-identical.",
+  "identity_metadata": "Author and copyright-holder placeholders require author completion before public release.",
+  "figure_and_citation_checks": {
+    "status": "PASS",
+    "validation_date": "2026-12-10",
+    "CFF_schema": "Official cffconvert 2.0.0 packaged CFF 1.2.0 schema; format checks enabled.",
+    "CFF_authors": "Placeholders are schema-valid but must be replaced before public release.",
+    "figures": {
+      "main": 5,
+      "supplementary": 7,
+      "PDF": 12,
+      "PNG": 12,
+      "seconds": 19.843,
+      "matplotlib": "3.10.8",
+      "scope": "Full redraw from released panel CSVs; no model fitting and no manuscript typesetting."
+    }
+  },
+  "release_readiness": "Scientific packaging checks pass. Authors must fill citation names and copyright holders before public release."
+}

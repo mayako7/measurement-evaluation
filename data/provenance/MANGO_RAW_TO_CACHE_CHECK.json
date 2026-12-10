@@ -1,0 +1,47 @@
+{
+  "conflicting_metadata_ids": [
+    8502
+  ],
+  "conflicts_by_field": {
+    "cultivar": [
+      8502
+    ],
+    "date": [
+      8502
+    ]
+  },
+  "cohorts": [
+    {
+      "cohort": "instrument_high",
+      "materials": 715,
+      "train": 503,
+      "test": 212,
+      "all_values_equal": true
+    },
+    {
+      "cohort": "instrument_low",
+      "materials": 692,
+      "train": 454,
+      "test": 238,
+      "all_values_equal": true
+    },
+    {
+      "cohort": "instrument_mid",
+      "materials": 654,
+      "train": 414,
+      "test": 240,
+      "all_values_equal": true
+    },
+    {
+      "cohort": "temperature_15006",
+      "materials": 690,
+      "train": 431,
+      "test": 259,
+      "all_values_equal": true
+    }
+  ],
+  "spectral_elements_compared": 1275552,
+  "max_abs_difference": 0.0,
+  "record_cohort_instances": 12384,
+  "editorial_correction": "Methods and Supplementary Table 12 said two excluded identifiers; frozen qualification and reconstructed source show one identifier (8502), conflicting in two metadata fields."
+}

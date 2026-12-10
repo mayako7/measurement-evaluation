@@ -1,0 +1,9 @@
+{
+  "files_reconstructed": 1200,
+  "integration_records": 30000,
+  "elements_compared": 76800000,
+  "max_abs_difference": 0.0,
+  "nonmatching_files": [],
+  "elapsed_seconds": 40.70568609237671,
+  "scope": "Every provider-released integration of the selected 150-material/eight-condition cohort; no acquisition-instrument binary records or independent-preparation replicates claimed."
+}

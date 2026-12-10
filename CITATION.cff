@@ -1,0 +1,21 @@
+# Replace the author placeholders before the public release.
+# Add repository-code, date-released and DOI only after they actually exist.
+cff-version: 1.2.0
+message: "Please cite this software and the associated manuscript when using this code."
+type: software
+title: "Measurement audit: More measurements do not guarantee better predictions or reliable comparisons"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: "REPLACE_WITH_AUTHOR_SURNAME"
+    given-names: "REPLACE_WITH_AUTHOR_GIVEN_NAMES"
+abstract: >-
+  Computational controls separating pairing information from predictive geometry,
+  with matched acquisition-to-comparison analyses, statistical error targets and
+  physical-unit measurement decisions across public spectroscopy data.
+keywords:
+  - measurement evaluation
+  - spectroscopy
+  - predictive geometry
+  - conformal ordering
+  - reproducible research

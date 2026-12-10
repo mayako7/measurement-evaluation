@@ -1,0 +1,50 @@
+{
+  "status": "FROZEN_BEFORE_NONLINEAR_FITS",
+  "date": "2026-12-05",
+  "scope": "LIBS only; all 150 materials, three oxide targets, 56 directed contexts, all five original acquisition/mechanism folds; 120 fitting/30 held-out materials per fold. Distinct from the 60/60/30 linkage protocol.",
+  "source_roles": "LIBS_ALL_ACTION_OOF.npz: original folds, IDs and raw references. All spectra of a material remain together.",
+  "representations": "Same retained per-condition PCs, original versus divided by training PC SD; per-role standardization and full-SVD PCA max40 fit only on training materials, inner three folds by position modulo3.",
+  "actions": "Common initial A1; repeat adds distinct A2 and averages, switch adds B1 and concatenates. Fit on same material/condition mean spectra as original mechanism analysis. All32 archived label-independent scan plans; first4 inner-validation plans. Equal record count, not equal operating cost.",
+  "RF": {
+    "role": "Positive-coordinate-scaling invariance boundary control, not required to reverse; report finite-precision departures.",
+    "n_estimators": 128,
+    "criterion": "squared_error",
+    "max_features": 1.0,
+    "min_samples_leaf": 2,
+    "bootstrap": true,
+    "n_jobs": 1,
+    "selection": "None; fixed hyperparameters. Separate standardized-target fits per oxide, head and fold. Seed 20261205+10000*fold+100*head+target, identical across representations."
+  },
+  "RBF": {
+    "role": "Distance-metric dependence control after global length-scale normalization and training-only hyperparameter selection.",
+    "kernel": "exp(-factor * squared_distance / median_training_pair_squared_distance)",
+    "gamma_factors": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "normalized_penalties": [
+      1e-06,
+      1e-05,
+      0.0001,
+      0.001,
+      0.01,
+      0.1,
+      1.0
+    ],
+    "alpha": "normalized_penalty*n_training",
+    "intercept": "Centered training kernel and centered targets; query centering uses training statistics.",
+    "selection": "All21 combinations by inner original-unit MSE, separately per target/head/representation; single-condition loss combines one- and two-record MSE, fusion uses two-condition MSE. Ties favor larger normalized penalty, then smaller gamma factor. No test-based selection.",
+    "compensated_metric_control": "Scaled PC coordinates multiplied back by their training component SD reproduce original distances, kernels and selected original-model predictions; pure algebraic check, no extra action-selection model."
+  },
+  "reporting": "Retain all contexts, targets, folds and scan plans including null/opposite effects. Directional accuracy on test material pairs with reference gap>0.5 outer-fitting response SD; average all32 scan plans then equally weight targets and directed contexts. Also standardized RMSE, prediction changes, RF invariance and selected-grid boundaries. Do not treat dependent directions/plans/folds as independent experiments.",
+  "validation": "RF fitted tree feature/child structures and leaf values compared across coordinate scales; actual prediction maximum/count and E2 differences recorded. RBF eigen solver compared with sklearn KernelRidge on centered Gram matrices; compensated metric distances/kernels/predictions checked. Archive hashes and role separation verified.",
+  "manuscript": "Only after results are complete and checked, add short mechanism paragraph and Methods plus a supplementary figure; keep five main figures unchanged. No claim of universal nonlinear reversal or higher accuracy.",
+  "source_sha256": {
+    "C:\\Users\\Augustus\\Documents\\Codex\\2026-09-30\\ai-materials-characterization-microstructure-microscope-magnification\\outputs\\MEASUREMENT_RELIABILITY_EXPANSION_2026-11-26\\LIBS_ALL_ACTION_OOF.npz": "8c9a6bd5a5248d073414f370159d30a5b5e26abb13b121a83cb1e14dcbdf9947",
+    "C:\\Users\\Augustus\\Documents\\Codex\\2026-09-30\\ai-materials-characterization-microstructure-microscope-magnification\\outputs\\MEASUREMENT_RELIABILITY_EXPANSION_2026-11-26\\LIBS_SCAN_INDEX_PLANS.npz": "d9dc2d70d3ae43f7411b611cdf495036d4dbce9f2be52aed258f4be76b787da1",
+    "C:\\Users\\Augustus\\Documents\\Codex\\2026-09-30\\ai-materials-characterization-microstructure-microscope-magnification\\outputs\\MEASUREMENT_RELIABILITY_EXPANSION_2026-11-26\\LIBS_SCAN_CACHE.npz": "aef8721d90935bd482152ca5ac4a94dcb76958130a6f655f8d3f2d29a51d00da",
+    "C:\\Users\\Augustus\\Documents\\Codex\\2026-09-30\\ai-materials-characterization-microstructure-microscope-magnification\\outputs\\MEASUREMENT_RELIABILITY_EXPANSION_2026-11-26\\LIBS_RAW_INDEX.json": "3e1c948ec0f4dabea8b8dc9d59004830568f7ea85836eca4e2970753cdbbcc10",
+    "C:\\Users\\Augustus\\Documents\\Codex\\2026-09-30\\ai-materials-characterization-microstructure-microscope-magnification\\outputs\\CR_LIBS_LINKAGE_20261205\\PROTOCOL.json": "9c4d7a3eabd52887e0adeaed07f523411a08af9571b45d0de84360dcc5169811"
+  }
+}

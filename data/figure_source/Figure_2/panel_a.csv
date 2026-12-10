@@ -1,0 +1,3 @@
+control,identity,matched_penalty
+Duplicated fitting block,"H(2K,alpha) = H(K,alpha/2)",2alpha
+Invertible retained-coordinate transform,M = (T T^transpose)^(-1),Transform metric to preserve predictions

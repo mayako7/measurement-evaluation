@@ -1,0 +1,9 @@
+cohort,representation,A,B,setting,test_year,advantage_pp
+instrument_low,original,15006_low,15016_low,CV_WIDE,2017,-0.99657264218130359
+instrument_low,original,15016_low,15006_low,CV_WIDE,2017,0.82965586529659685
+instrument_low,pc_unit_variance,15006_low,15016_low,CV_WIDE,2017,-0.52189312239300234
+instrument_low,pc_unit_variance,15016_low,15006_low,CV_WIDE,2017,1.0499860107843983
+instrument_mid,original,15006_mid,15016_mid,CV_WIDE,2017,3.0243781474133979
+instrument_mid,original,15016_mid,15006_mid,CV_WIDE,2017,-2.2403860827102
+instrument_mid,pc_unit_variance,15006_mid,15016_mid,CV_WIDE,2017,2.1809349407395984
+instrument_mid,pc_unit_variance,15016_mid,15006_mid,CV_WIDE,2017,-3.8010580395747007

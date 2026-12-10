@@ -1,0 +1,11 @@
+fold,representation,setting,action,advantage_pp
+0,original,CV_BASE6,permuted_B,-2.693137038018484
+0,original,CV_BASE6,real_AB,0.63929967432478507
+1,original,CV_BASE6,permuted_B,-2.238275717443956
+1,original,CV_BASE6,real_AB,0.85254274060108737
+2,original,CV_BASE6,permuted_B,-3.1221085716098802
+2,original,CV_BASE6,real_AB,0.96233330968771436
+3,original,CV_BASE6,permuted_B,-3.0202815193781367
+3,original,CV_BASE6,real_AB,1.1594478373058574
+4,original,CV_BASE6,permuted_B,-2.2821194337442638
+4,original,CV_BASE6,real_AB,1.0601745733770744

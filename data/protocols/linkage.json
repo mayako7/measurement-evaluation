@@ -1,0 +1,34 @@
+{
+  "status": "FROZEN_BEFORE_NEW_FITS",
+  "date": "2026-12-05",
+  "scope": "LIBS only; 150 materials, all three oxide targets, all 56 directed contexts, five fixed existing reliability role assignments.",
+  "roles": "Per fold reuse archived f*_c0.5_K2O_ridge_cv6 roles: 60 fitting, 60 calibration, 30 test. All spectra of each material remain together. Three inner folds formed by position modulo 3 within fitting indices.",
+  "geometries": [
+    "original PCs / fixed alpha 10",
+    "original PCs / six-candidate training CV",
+    "training-unit-variance PCs / fixed alpha 10",
+    "training-unit-variance PCs / six-candidate training CV"
+  ],
+  "primary_contrast": "Original fixed Ridge versus original CV Ridge, using each geometry-specific training-OOF selected action.",
+  "secondary_contrast": "Original CV versus scaled CV, using their own training-selected actions; scaled fixed versus scaled CV retained as sensitivity.",
+  "precheck": "First generate full prediction/OOF results on fold 0 at 60 fitting materials and report all targets/contexts. Then complete the same predeclared five folds. Precheck is diagnostic, not permission to pick successful targets, directions, folds or a preferred representation; null or weakened reversal is retained.",
+  "observations": "Both actions share A1. Repeat adds distinct A2 and averages A1/A2; switch adds B1 and concatenates condition features. Common fitting support is training-material mean spectra. Use all 32 archived label-independent scan plans; first four plans for inner OOF. Calibration and test use the same frozen two-record rule for each plan; never average observations across plans before inference.",
+  "models": "Per-condition standardization and full-SVD PCA (max 40, at most n_fit-1), trained within fitting roles. Scaled PCs divide by training component SD (<=1e-10 uses 1). Free-intercept Ridge, alpha 10 or normalized candidates [2e-5,2e-4,2e-3,2e-2,.2,2]*n_fit; ties favor larger penalty.",
+  "selection": "For each task/direction choose repeat or switch by training-OOF directional accuracy at gap >0.5 outer-fitting response SD; exact ties/undefined choose repeat. Hyperparameters use the archived action-specific inner-MSE criteria. No calibration/test outcomes select actions or representations.",
+  "inference": "Freeze scalar prediction rule per context/plan before calibration. Primary alpha=0.1; all 435 held-out unordered pairs. Consistent e-BH and exact shared-independent-uniform U-eBH via the previously validated ordering_fdr implementation. Directional errors are relative to stored oxide references, ties count wrong.",
+  "set_units": "An instance is fold x oxide target x directed context x scan plan x unordered test pair. Added=unaccepted→accepted; removed=accepted→unaccepted; orientation reversal=accepted in both but opposite predicted signs. These three definitions avoid counting a reversal again as membership addition/removal. Also record all prediction sign flips separately.",
+  "randomization": "Use one common independent uniform U to couple the two pipelines being compared. Report deterministic consistent-eBH integer counts and U-eBH expected counts separately. Exact membership probability p_j yields expected additions max(p_B-p_A,0), removals max(p_A-p_B,0), accepted orientation reversals min(p_A,p_B)*opposite_sign. Do not select a favorable U.",
+  "counterfactuals": "Include fixed actions (repeat/repeat; switch/switch) and a two-step path fixed geometry/fixed-policy → CV geometry/fixed-policy → CV geometry/CV-policy, plus action-only contrasts, to separate direct predictor effects from action-mediated changes. Sets need not decompose additively.",
+  "reporting": "All five folds, targets, contexts and plans retained. Give totals of dependent decision instances, averages per 435-pair batch and unique oxide/material-pair unions; unique unions can overlap across contexts and are not independent replications. Do not treat folds/scan plans as IID scientific experiments.",
+  "examples": "Choose at most two distinct oxide/material pairs retrospectively by median absolute reference gap within predeclared change classes; prioritize instances with different training-selected actions if available and explicitly label this selection. No effect estimates are computed only on the examples.",
+  "outputs": [
+    "all predictions and OOF choices",
+    "precheck and fold-level acquisition contrasts",
+    "head-level inference arrays",
+    "matched-set change tables",
+    "integer and expected summaries",
+    "traceable pair examples",
+    "source/code hashes and numerical validation"
+  ],
+  "manuscript_policy": "Keep current Markdown/figures frozen during feasibility. New results live here first; incorporation is a later editorial step."
+}

@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "date": "2026-12-08",
+  "clean_environment": "Fresh venv; include-system-site-packages=false; ordinary installed wheel; Python -I; all scientific dependency files within venv.",
+  "demo_seconds": 3.046860456466675,
+  "full_nonlinear_folds": 5,
+  "full_linkage_folds": 5,
+  "full_inference_folds": 5,
+  "arrays_compared": 95,
+  "array_elements_compared": 103173210,
+  "all_arrays_exactly_equal": true,
+  "maximum_array_difference": 0,
+  "complete_table_checks": 6,
+  "archived_replay_systems": [
+    "Raman",
+    "LIBS",
+    "Sugarcane",
+    "Mango",
+    "Wheat",
+    "Grapevine"
+  ],
+  "refitting_scope": "Complete new LIBS nonlinear and common-role linkage analyses from the unchanged binned record cache. Native provider preprocessing and all six-system raw refits are not claimed.",
+  "modules": [
+    {
+      "module": "aggregate.py",
+      "sha256": "6bdd1b141c63287b8595b1fc4907cd9f9f93c30ea1a75b5a8d1586fb26805a15",
+      "same_as_full_fit_run": true,
+      "final_CLI_exercised": false
+    },
+    {
+      "module": "cli.py",
+      "sha256": "3ec427a6ab4a5a7d8a021568937ee88154758e9fd72f23817305827b63c52cee",
+      "same_as_full_fit_run": false,
+      "final_CLI_exercised": true
+    },
+    {
+      "module": "core.py",
+      "sha256": "9062f56409557e96e1b20215a8a5ec66140ec57b175d629f244af69139453e49",
+      "same_as_full_fit_run": true,
+      "final_CLI_exercised": false
+    },
+    {
+      "module": "inference.py",
+      "sha256": "1e3a247cea57261e3060229d606e629355022ebf1be358a63661e7b311e0c9d9",
+      "same_as_full_fit_run": true,
+      "final_CLI_exercised": false
+    },
+    {
+      "module": "io.py",
+      "sha256": "a8495f58df5d5ea649f638f9d1a2adf346475526b8dd43b64314ba476f07a087",
+      "same_as_full_fit_run": true,
+      "final_CLI_exercised": false
+    },
+    {
+      "module": "linkage.py",
+      "sha256": "cf14756a134a3ad82fca7b886cb6f26f98ac42ebab4911041732481573f080b4",
+      "same_as_full_fit_run": true,
+      "final_CLI_exercised": false
+    },
+    {
+      "module": "nonlinear.py",
+      "sha256": "23b7a42cc2d9df647eedf62cc83c68768e1e418621007da782d0de799f0bde62",
+      "same_as_full_fit_run": true,
+      "final_CLI_exercised": false
+    },
+    {
+      "module": "ordering.py",
+      "sha256": "ac3289313097f9f1110aa4ab91eb47d1129b18ebc7ba907bc8590d57e5b40b7f",
+      "same_as_full_fit_run": true,
+      "final_CLI_exercised": false
+    },
+    {
+      "module": "__init__.py",
+      "sha256": "f8bd8c28f9c97d1cba63d4d1ff8f3a984ed5e88830ad7a6a861b5667850de71d",
+      "same_as_full_fit_run": true,
+      "final_CLI_exercised": false
+    },
+    {
+      "module": "__main__.py",
+      "sha256": "cf7390a2508a0fcad4777a4a629fc5212ab655cb45845975995f835676a834e3",
+      "same_as_full_fit_run": true,
+      "final_CLI_exercised": false
+    }
+  ],
+  "author_fields": "Author will complete signature, submission declarations, public repository/DOI and release license later."
+}

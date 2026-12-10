@@ -1,0 +1,23 @@
+[
+  {
+    "file": "MangoDMC_NIR_Data_v3.csv",
+    "bytes": 35273684,
+    "sha256": "1e0e450417ed96b47b3808556706afa84a2e6441a76e380a8b64b18d85fddee1",
+    "source": "https://data.mendeley.com/public-files/datasets/46htwnp833/files/10975117-717b-4504-a372-7845b4c42237/file_downloaded",
+    "registered_hash_matches": true
+  },
+  {
+    "file": "SampleDescriptionTable.png",
+    "bytes": 42373,
+    "sha256": "5ebd2be8c00ebb7b2fcb30d147a461902c601abc0682b0318978ff2ea7332e07",
+    "source": "https://data.mendeley.com/public-files/datasets/46htwnp833/files/6ef2328c-3b2c-48e7-8156-f633199150de/file_downloaded",
+    "registered_hash_matches": true
+  },
+  {
+    "file": "MangoDMC_NIR_Data_v4.csv",
+    "bytes": 259972844,
+    "sha256": "367c377255c350f322387236ed121629807055baa3f02aeaf5a76fe9ada518b6",
+    "source": "https://data.mendeley.com/public-files/datasets/46htwnp833/files/747b2613-4d0a-4628-8aaf-8fc5547d286e/file_downloaded",
+    "registered_hash_matches": true
+  }
+]
