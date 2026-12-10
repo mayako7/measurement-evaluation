@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "measurement-audit"
-version = "1.0.0"
+version = "1.0.1"
 description = "Information-matched controls and reliability analysis for measurement evaluation"
 readme = "README.md"
 license = {text = "MIT"}

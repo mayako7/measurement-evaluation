@@ -4,7 +4,7 @@ cff-version: 1.2.0
 message: "Please cite this software and the associated manuscript when using this code."
 type: software
 title: "Measurement audit: More measurements do not guarantee better predictions or reliable comparisons"
-version: 1.0.0
+version: 1.0.1
 license: MIT
 authors:
   - family-names: "Xu"
