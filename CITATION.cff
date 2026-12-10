@@ -7,8 +7,14 @@ title: "Measurement audit: More measurements do not guarantee better predictions
 version: 1.0.0
 license: MIT
 authors:
-  - family-names: "REPLACE_WITH_AUTHOR_SURNAME"
-    given-names: "REPLACE_WITH_AUTHOR_GIVEN_NAMES"
+  - family-names: "Xu"
+    given-names: "Ziang"
+  - family-names: "Li"
+    given-names: "Yijun"
+  - family-names: "Li"
+    given-names: "Jianshu"
+  - family-names: "Cheng"
+    given-names: "Peng"
 abstract: >-
   Computational controls separating pairing information from predictive geometry,
   with matched acquisition-to-comparison analyses, statistical error targets and
