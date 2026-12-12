@@ -1,0 +1,5 @@
+label,value,lo,hi,state,key,declared_difference,unit
+W1 ref,3.75,3.75,3.75,point_only,blue,0.14000000000000001,protein percentage points
+W1 pred,3.9504156569544202,2.0750561339150604,5.82577517999378,point_only,purple,0.14000000000000001,protein percentage points
+W2 ref,-1.1499999999999999,-1.1499999999999999,-1.1499999999999999,point_only,blue,0.14000000000000001,protein percentage points
+W2 pred,0.037033613933884303,-1.7066326959000757,1.7806999237678443,point_only,purple,0.14000000000000001,protein percentage points

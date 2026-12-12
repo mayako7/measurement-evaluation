@@ -1,0 +1,8 @@
+Mode,System,Completed refits,Unit role split
+UQ,RAMAN,60,40/40/20 fit/cal/test
+UQ,LIBS,60,40/40/20 fit/cal/test
+UQ,WHEAT,60,40/40/20 fit/cal/test
+UQ,WVAPOL,60,40/40/20 fit/cal/test
+ACT,RAMAN,60,80/20 train/test
+ACT,LIBS,60,80/20 train/test
+ACT,SUGARCANE,60,80/20 train/test

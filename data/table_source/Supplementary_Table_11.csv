@@ -1,0 +1,5 @@
+Coordinates,Grid,Mean gain (pp),Fold minimum (pp),Fold maximum (pp)
+Original,6 candidates,0.935,0.639,1.159
+Original,9 candidates,0.566,0.180,0.973
+Unit variance,6 candidates,−0.017,−0.616,0.270
+Unit variance,9 candidates,−0.017,−0.616,0.270

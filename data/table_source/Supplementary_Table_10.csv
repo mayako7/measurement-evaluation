@@ -1,0 +1,9 @@
+Coordinates,Action,Fixed α = 10 gain (pp),CV gain (pp)
+Original,real_AB,−1.655,0.935
+Original,AA_blocks,−0.116,0.223
+Original,AA_matched_penalty,0.000,0.000
+Original,permuted_B,−5.358,−2.671
+Unit variance,real_AB,−1.385,−0.017
+Unit variance,AA_blocks,0.000,0.000
+Unit variance,AA_matched_penalty,0.000,0.000
+Unit variance,permuted_B,−6.690,−8.764

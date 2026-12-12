@@ -1,0 +1,10 @@
+Calibration n,Batch m,Procedure,Mean FDP,Monte Carlo SE
+18,9,U_consistent,0.025,0.002
+18,9,consistent,0.024,0.002
+18,9,raw,0.024,0.002
+80,20,U_consistent,0.058,0.003
+80,20,consistent,0.051,0.003
+80,20,raw,0.060,0.003
+160,30,U_consistent,0.073,0.002
+160,30,consistent,0.062,0.002
+160,30,raw,0.069,0.002

@@ -1,0 +1,4 @@
+Property,Released unit,Source definition and reference
+Wheat protein,Percentage points (12% moisture basis),CNIRS/IDRC 2016 shootout rules (ref. 21): 0.14 pp across-model NIR reproducibility SD; ~0.07 pp within manufacturer.
+Leaf mass per area (LMA),mg cm−2,"Dry mass divided by area for a 3-cm-diameter leaf disc oven-dried at 60 °C for one week (refs. 22, 23)."
+Leaf water quantity (WQ),mg per leaf disc,"Fresh minus dry mass per 3-cm-diameter leaf disc (refs. 22, 23)."

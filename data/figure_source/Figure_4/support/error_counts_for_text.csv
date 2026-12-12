@@ -1,0 +1,3 @@
+contrast,n_batches,accepted_orientation_reversals,correct_to_wrong,wrong_to_correct,reference_ties,correct_to_wrong_fraction,reversals_per_batch,old_mean_batch_FDP,new_mean_batch_FDP
+primary_action_only_CV,26880,19210,9450,9711,49,0.49193128578865175,0.7146577380952381,0.0634752692481723,0.0639173080081215
+coordinate_total,26880,85747,55043,30282,422,0.6419233325947263,3.1899925595238097,0.0639173080081215,0.0558452063769612

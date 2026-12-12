@@ -40,8 +40,8 @@ all six systems. Inputs are immutable and outputs go to `results/`.
 |---|---|
 | `measurement_audit/` | Standalone fitting, ordering, inference and matched-set analysis |
 | `data/` | Real-record demo, roles, plans, protocols, processed replay tables and expected results |
-| `data/figure_source/` | All 60 panel-level CSV source tables for five main and seven supplementary figures |
-| `data/figure_workbooks/` | Twelve editable per-figure Excel source-data workbooks |
+| `data/figure_source/` | All 63 panel-level CSV source tables for six main and seven supplementary figures |
+| `data/figure_workbooks/` | Thirteen editable per-figure Excel source-data workbooks |
 | `data/analysis_records/` | Scientific result tables supporting the figure panels; large CSVs are gzip-compressed without changing values |
 | `data/provenance/` | Provider metadata, native-record inventory and raw-to-cache checks |
 | `figures/` | Final figure-generation scripts with portable input/output paths |
@@ -61,7 +61,7 @@ inputs; the standalone CLI does not execute those paths.
 .venv/Scripts/python figures/render.py --which all --out results/figures
 ```
 
-`--which main` draws the five main figures; `--which supplementary` draws the
+`--which main` draws the six main figures; `--which supplementary` draws the
 seven supplementary figures. These commands use the released panel tables and
 write PDF/PNG exports. Font availability can affect layout; final manual
 typesetting changes in the submitted manuscript are not promised pixel for pixel.
@@ -74,7 +74,8 @@ mapping see [the dictionary](docs/DATA_DICTIONARY.md) and
 The companion **`measurement-evaluation-data-v1.0.0.zip`** contains the complete
 processed LIBS record cache and licensed provider-record archives. Download it
 from the accompanying data deposit/release and retain its `.sha256` sidecar.
-This source bundle intentionally has no guessed download URL or DOI.
+The unchanged native-input archive is available from the v1.0.0 data release:
+https://github.com/mayako7/measurement-evaluation/releases/download/v1.0.0/measurement-evaluation-data-v1.0.0.zip .
 
 ```powershell
 .venv/Scripts/python tools/install_full_data.py ../measurement-evaluation-data-v1.0.0.zip
@@ -150,3 +151,18 @@ to the repository and install without network access:
 ```
 
 This optional wheel archive is specific to Windows x86-64 / Python 3.12.
+
+## Six-main-figure submission update (12 December2026)
+
+Figure4 promotes the controlled LIBS action-to-comparison result from the
+SupplementaryFigure6 archive. Previous main Figures4 and5 are now Figures5 and6;
+all seven supplementary figure numbers are unchanged. The dataset overview is
+SupplementaryTable17, and SupplementaryTables1–17 are in `data/table_source/`.
+The data include the complete transition table, all five primary action-only
+folds, unrounded per-batch values and the correctness-reversal count definitions.
+See [the submission mapping](docs/SIX_FIGURE_SUBMISSION_20261212.md).
+
+The analytical code version1.0.1 is archived at
+https://doi.org/10.5281/zenodo.25053350 . The six-figure display/data update is a
+later repository update; it does not alter that immutable deposited version or
+claim that the new display organization was already in the archived ZIP.

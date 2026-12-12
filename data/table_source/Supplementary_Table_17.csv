@@ -1,0 +1,7 @@
+System,Independent grouping,Recorded conditions,References and role
+Raman,45 formulation identities,8 instruments; 6 repeat-capable,"Glucose, acetate, MgSO₄; reliability and acquisition"
+LIBS,150 material identities,2 atmospheres × 4 energies,"Na₂O, K₂O, P₂O₅; reliability and acquisition"
+Wheat,248 materials,9 labeled instrument conditions,Protein; reliability and physical-unit decisions
+Grapevine leaves,"246 cultivars; 1,438 leaves",MicroNIR and NeoSpectra,"LMA, WQ; reliability and physical-unit decisions"
+Sugarcane,57 complete materials,MicroNIR triplicates plus 6 paired instruments,"TS, CP, ADF, IVOMD; acquisition"
+Mango,715 high; 692 low; 654 mid; 690 thermal; overlapping fruits,Two instrument IDs; three temperature bands,Dry matter; independent-cohort temporal checks

@@ -1,5 +1,0 @@
-family,blocks_min,blocks_max,potential_pairs_min,potential_pairs_max,FWER_partition_blocks_required,accepted_zero_error_pairs_required,risk_target,confidence,number_of_tested_margins
-RAMAN,2,2,9,9,9,47,0.10000000000000001,0.94999999999999996,7
-LIBS,2,2,30,30,9,47,0.10000000000000001,0.94999999999999996,7
-WHEAT,1,2,49,50,9,47,0.10000000000000001,0.94999999999999996,7
-WVAPOL,1,2,49,49,9,47,0.10000000000000001,0.94999999999999996,7

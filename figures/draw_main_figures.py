@@ -1,5 +1,5 @@
 """
-Compact, high-density Nature Computational Science redesign of Main Figures 1–5.
+Compact, high-density Nature Computational Science redesign of Main Figures 1–6.
 Completely independent multi-column editorial layouts with raincloud half-violins,
 solid white-stroked markers, shaded spectra, shared axes, and tight spacing.
 Reads directly from verified source_data CSVs without altering any data.
@@ -876,7 +876,7 @@ def draw_figure_3():
 # Row 1: d (Observed FDP 34%) | e (Compact structured bar-table 66%)
 # Row 2: f (Calibration allocation 44%) | g1 (Blocks 28%) | g2 (Pairs 28%)
 # =============================================================================
-def draw_figure_4():
+def draw_figure_5():
     apply_ncs_style()
     fig = plt.figure(figsize=(DOUBLE_COL, 5.90))
 
@@ -895,7 +895,7 @@ def draw_figure_4():
 
     # --- Panel a: Raman spectra ---
     ax_a = fig.add_subplot(gs_r0[0, 0])
-    df_a = load_csv("Figure_4", "panel_a")
+    df_a = load_csv("Figure_5", "panel_a")
     for cond, col, fa in [("Anton532", PALETTE["teal"], 0.12),
                           ("Timegate", PALETTE["indigo"], 0.10)]:
         sub = df_a[df_a["condition"] == cond].sort_values("spectral_coordinate")
@@ -916,7 +916,7 @@ def draw_figure_4():
 
     # --- Panel b: Coverage and accepted conclusions (Raincloud + Primary diamonds) ---
     ax_b = fig.add_subplot(gs_r0[0, 1])
-    df_b = load_csv("Figure_4", "panel_b")
+    df_b = load_csv("Figure_5", "panel_b")
     refits = df_b[df_b["evidence_level"] == "complete_refit"]
     prim = df_b[df_b["evidence_level"] == "primary_analysis"]
 
@@ -950,7 +950,7 @@ def draw_figure_4():
 
     # --- Panel c: Errors within nonempty accepted sets ---
     ax_c = fig.add_subplot(gs_r0[0, 2])
-    df_c = load_csv("Figure_4", "panel_c")
+    df_c = load_csv("Figure_5", "panel_c")
     ax_c.scatter(df_c["n_certified"], df_c["pooled_accepted_error"] * 100.0,
                  s=22, facecolor=PALETTE["rose"], edgecolor="white",
                  linewidth=0.45, alpha=0.88, zorder=3)
@@ -969,7 +969,7 @@ def draw_figure_4():
 
     # --- Panel d: Observed FDP (grouped bars + caps) ---
     ax_d = fig.add_subplot(gs_r1[0, 0])
-    df_d = load_csv("Figure_4", "panel_d")
+    df_d = load_csv("Figure_5", "panel_d")
     fams = [("RAMAN", "R"), ("LIBS", "L"), ("WHEAT", "W"), ("WVAPOL", "G")]
     ax_d.axhline(10.0, color=PALETTE["muted"], linestyle=(0, (3.0, 2.2)), lw=0.80, zorder=1)
     bw = 0.30
@@ -1000,7 +1000,7 @@ def draw_figure_4():
 
     # --- Panel e: Pure graphical grouped bar plot (no embedded table!) ---
     ax_e = fig.add_subplot(gs_r1[0, 1])
-    df_e = load_csv("Figure_4", "panel_e")
+    df_e = load_csv("Figure_5", "panel_e")
     e_fams = [("RAMAN", "Raman"), ("LIBS", "LIBS"), ("WHEAT", "Wheat"), ("WVAPOL", "Grapevine")]
     e_methods = [
         ("LeeRen_Partition",       "Partition / FWER", PALETTE["coral"],   "s", -0.27),
@@ -1043,7 +1043,7 @@ def draw_figure_4():
 
     # --- Panel f: Calibration allocation ---
     ax_f = fig.add_subplot(gs_r2[0, 0])
-    df_f = load_csv("Figure_4", "panel_f")
+    df_f = load_csv("Figure_5", "panel_f")
     f_specs = [
         ("WHEAT",  "Wheat",     PALETTE["emerald"], "o"),
         ("WVAPOL", "Grapevine", PALETTE["rose"],    "s"),
@@ -1068,7 +1068,7 @@ def draw_figure_4():
     panel_title(ax_f, "f", "Calibration-split sensitivity (U-eBH)", x_letter=-0.16, y=1.07)
 
     # --- Panel g: Calibration resources (g1 & g2) ---
-    df_g = load_csv("Figure_4", "panel_g")
+    df_g = load_csv("Figure_5", "panel_g")
     fam_order = [("RAMAN", "R"), ("LIBS", "L"), ("WHEAT", "W"), ("WVAPOL", "G")]
 
     ax_g1 = fig.add_subplot(gs_r2[0, 1])
@@ -1110,13 +1110,13 @@ def draw_figure_4():
     ax_g2.set_ylabel("Potential disjoint pairs")
     style_axis(ax_g2, grid_y=True)
 
-    save_figure(fig, "Figure_4")
+    save_figure(fig, "Figure_5")
 
 
 # =============================================================================
 # FIGURE 5  (Compact 3-row matrix: 7.09 x 5.65 in)
 # =============================================================================
-def draw_figure_5():
+def draw_figure_6():
     apply_ncs_style()
     fig = plt.figure(figsize=(DOUBLE_COL, 5.45))
 
@@ -1132,7 +1132,7 @@ def draw_figure_5():
 
     # --- Panel a: Wheat NIR ---
     ax_a = fig.add_subplot(gs_top[0, 0])
-    df_a = load_csv("Figure_5", "panel_a")
+    df_a = load_csv("Figure_6", "panel_a")
     for cond, col, fa in [("A1", PALETTE["teal"], 0.10), ("C1", PALETTE["indigo"], 0.08)]:
         sub = df_a[df_a["condition"] == cond].sort_values("spectral_coordinate")
         ax_a.fill_between(sub["spectral_coordinate"], 0, sub["display_normalized_signal"],
@@ -1151,7 +1151,7 @@ def draw_figure_5():
 
     # --- Panel b: Grapevine NIR ---
     ax_b = fig.add_subplot(gs_top[0, 1])
-    df_b = load_csv("Figure_5", "panel_b")
+    df_b = load_csv("Figure_6", "panel_b")
     for cond, col, fa in [("MicroNIR", PALETTE["teal"], 0.10), ("NeoSpectra", PALETTE["indigo"], 0.08)]:
         sub = df_b[df_b["condition"] == cond].sort_values("spectral_coordinate")
         ax_b.fill_between(sub["spectral_coordinate"], 0, sub["display_normalized_signal"],
@@ -1181,7 +1181,7 @@ def draw_figure_5():
     ]
     for ci, pfile, letter, title, xlabel, xlim, xticks in pair_specs:
         ax = fig.add_subplot(gs_bot[0, ci])
-        df = load_csv("Figure_5", pfile)
+        df = load_csv("Figure_6", pfile)
         delta = df["declared_difference"].iloc[0]
         ax.axvspan(-delta, delta, color=PALETTE["band"], alpha=0.9, zorder=0)
         ax.axvline(0, color=PALETTE["muted"], linestyle=(0, (3, 2.2)), lw=0.72, zorder=1)
@@ -1222,7 +1222,7 @@ def draw_figure_5():
 
     for ci, pfile, letter, vmark, vlbl, xlabel, xlim, ylim, yticks, ylabel in thresh_specs:
         ax = fig.add_subplot(gs_bot[1, ci])
-        df = load_csv("Figure_5", pfile)
+        df = load_csv("Figure_6", pfile)
         series_list = list(dict.fromkeys(df["series"].tolist()))
         for si, sname in enumerate(series_list):
             sub = df[df["series"] == sname].sort_values("x")
@@ -1243,13 +1243,16 @@ def draw_figure_5():
                   fontsize=5.9, handlelength=1.1)
         panel_title(ax, letter, "Threshold and reference-error sensitivity", x_letter=-0.22, y=1.07)
 
-    save_figure(fig, "Figure_5")
+    save_figure(fig, "Figure_6")
+
 
 
 if __name__ == "__main__":
+    from draw_linkage_figure import draw_figure4_new
     draw_figure_1()
     draw_figure_2()
     draw_figure_3()
-    draw_figure_4()
+    draw_figure4_new()
     draw_figure_5()
-    print("All 5 compact main figures generated successfully.")
+    draw_figure_6()
+    print("All 6 main figures generated successfully.")

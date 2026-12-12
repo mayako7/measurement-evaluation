@@ -1,0 +1,5 @@
+Target,Protected quantity,Calibration unit and finite-sample limit
+Marginal pair coverage,Probability a new reference difference lies within its interval,Family maximum per independent unit (union bound 1−2α) or disjoint-pair score (1−α; ref. 7).
+Batch FWER,Probability of at least one wrong ordering in a test batch,Conformal Bonferroni and partitioning procedures (ref. 10); finite calibration ranks (≥9 blocks at α = 0.1) may force abstention.
+Batch FDR,Expected false discovery proportion (zero for empty output),"Containment-adjusted e-BH and shared-uniform U-eBH for pair-set FDR (refs. 10, 11)."
+Accepted-pair risk,Conditional wrong fraction among accepted comparisons at stated confidence,"Independent disjoint calibration pairs across K fixed margins via exact Clopper–Pearson binomial bounds (refs. 9, 28)."

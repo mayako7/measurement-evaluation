@@ -1,0 +1,64 @@
+figure,panel,source_data,result_files,status
+Figure_1,a,figure_csv/Figure_1/panel_a.csv,results/CR_REVISION_20261126/STRENGTHENING_PROTOCOL.json,PASS
+Figure_1,b,figure_csv/Figure_1/panel_b.csv,results/CR_FIGURE_NARRATIVE_20261205/FIGURE_RAW_SOURCES.json,PASS
+Figure_1,c,figure_csv/Figure_1/panel_c.csv,results/CR_FIGURE_NARRATIVE_20261205/FIGURE_REFIT_PAIRED.csv; results/CR_REVISION_20261126/FIGURE_REFIT_PAIRED.csv,PASS
+Figure_1,d,figure_csv/Figure_1/panel_d.csv,results/CR_FIGURE_NARRATIVE_20261205/LIBS_TARGET_REFITS.csv; results/CR_REVISION_20261126/LIBS_TARGET_REFITS.csv,PASS
+Figure_1,e,figure_csv/Figure_1/panel_e.csv,results/CR_FIGURE_NARRATIVE_20261205/FIGURE_REFIT_PAIRED.csv; results/CR_REVISION_20261126/FIGURE_REFIT_PAIRED.csv,PASS
+Figure_1,f,figure_csv/Figure_1/panel_f.csv,results/CR_FIGURE_NARRATIVE_20261205/FIGURE_REFIT_PAIRED.csv; results/CR_REVISION_20261126/FIGURE_REFIT_PAIRED.csv,PASS
+Figure_2,a,figure_csv/Figure_2/panel_a.csv,results/CR_REVISION_20261126/MECHANISM_PROTOCOL.json,PASS
+Figure_2,b,figure_csv/Figure_2/panel_b.csv,results/CR_FIGURE_NARRATIVE_20261205/WIDE_FOLD_MEANS.csv; results/CR_SCIENCE_STRENGTHENING_20261126/WIDE_FOLD_MEANS.csv,PASS
+Figure_2,c,figure_csv/Figure_2/panel_c.csv,results/CR_FIGURE_NARRATIVE_20261205/WIDE_FOLD_MEANS.csv; results/CR_SCIENCE_STRENGTHENING_20261126/WIDE_FOLD_MEANS.csv,PASS
+Figure_2,d,figure_csv/Figure_2/panel_d.csv,results/CR_FIGURE_NARRATIVE_20261205/PLOT_PAYLOAD.json,PASS
+Figure_2,e,figure_csv/Figure_2/panel_e.csv,results/CR_FIGURE_NARRATIVE_20261205/PLOT_PAYLOAD.json,PASS
+Figure_2,f,figure_csv/Figure_2/panel_f.csv,results/CR_FIGURE_NARRATIVE_20261205/WIDE_FOLD_MEANS.csv; results/CR_SCIENCE_STRENGTHENING_20261126/WIDE_FOLD_MEANS.csv,PASS
+Figure_3,a,figure_csv/Figure_3/panel_a.csv,results/CR_SCIENCE_STRENGTHENING_20261126/MANGO_QUALIFICATION.json,PASS
+Figure_3,b,figure_csv/Figure_3/panel_b.csv,results/CR_FIGURE_NARRATIVE_20261205/EXTERNAL_ACTION_CONTRASTS.csv; results/CR_SCIENCE_STRENGTHENING_20261126/EXTERNAL_ACTION_CONTRASTS.csv,PASS
+Figure_3,c,figure_csv/Figure_3/panel_c.csv,results/CR_FIGURE_NARRATIVE_20261205/EXTERNAL_ACTION_CONTRASTS.csv; results/CR_SCIENCE_STRENGTHENING_20261126/EXTERNAL_ACTION_CONTRASTS.csv,PASS
+Figure_3,d,figure_csv/Figure_3/panel_d.csv,results/CR_FIGURE_NARRATIVE_20261205/EXTERNAL_ACTION_CONTRASTS.csv; results/CR_SCIENCE_STRENGTHENING_20261126/EXTERNAL_ACTION_CONTRASTS.csv,PASS
+Figure_3,e,figure_csv/Figure_3/panel_e.csv,results/CR_FIGURE_NARRATIVE_20261205/EXTERNAL_ACTION_CONTRASTS.csv; results/CR_SCIENCE_STRENGTHENING_20261126/EXTERNAL_ACTION_CONTRASTS.csv,PASS
+Figure_3,f,figure_csv/Figure_3/panel_f.csv,results/CR_FIGURE_NARRATIVE_20261205/EXTERNAL_POLICY_CONTRASTS.csv; results/CR_SCIENCE_STRENGTHENING_20261126/EXTERNAL_POLICY_CONTRASTS.csv,PASS
+Figure_4,a,figure_csv/Figure_4/panel_a.csv,results/CR_LIBS_LINKAGE_20261205/PROTOCOL.json,PASS
+Figure_4,b,figure_csv/Figure_4/panel_b.csv,results/CR_LIBS_LINKAGE_20261205/TRAINING_ACTION_CHOICES.csv,PASS
+Figure_4,c,figure_csv/Figure_4/panel_c.csv,results/CR_LIBS_LINKAGE_20261205/FOLD_CHANGE_TOTALS.csv; results/CR_LIBS_LINKAGE_20261205/LINKAGE_SUMMARY.csv,PASS
+Figure_5,a,figure_csv/Figure_5/panel_a.csv,results/CR_FIGURE_NARRATIVE_20261205/FIGURE_RAW_SOURCES.json,PASS
+Figure_5,b,figure_csv/Figure_5/panel_b.csv,results/CR_FIGURE_NARRATIVE_20261205/REFIT_UQ_UNITS.csv; results/CR_REVISION_20261126/REFIT_UQ_UNITS.csv,PASS
+Figure_5,c,figure_csv/Figure_5/panel_c.csv,results/CR_FIGURE_NARRATIVE_20261205/REFIT_UQ_UNITS.csv; results/CR_REVISION_20261126/REFIT_UQ_UNITS.csv,PASS
+Figure_5,d,figure_csv/Figure_5/panel_d.csv,results/CR_FIGURE_NARRATIVE_20261205/FDR_FULL_BATCH_SUMMARY.csv; results/CR_REVISION_20261126/FDR_FULL_BATCH_SUMMARY.csv,PASS
+Figure_5,e,figure_csv/Figure_5/panel_e.csv,results/CR_FIGURE_NARRATIVE_20261205/FDR_FULL_BATCH_SUMMARY.csv; results/CR_REVISION_20261126/FDR_FULL_BATCH_SUMMARY.csv,PASS
+Figure_5,f,figure_csv/Figure_5/panel_f.csv,results/CR_FIGURE_NARRATIVE_20261205/FIG4_BUDGET_SOURCE.csv,PASS
+Figure_5,g,figure_csv/Figure_5/panel_g.csv,results/CR_FIGURE_NARRATIVE_20261205/FIG4_RESOURCE_DISPLAY.csv,PASS
+Figure_6,a,figure_csv/Figure_6/panel_a.csv,results/CR_FIGURE_NARRATIVE_20261205/FIGURE_RAW_SOURCES.json,PASS
+Figure_6,b,figure_csv/Figure_6/panel_b.csv,results/CR_FIGURE_NARRATIVE_20261205/FIGURE_RAW_SOURCES.json,PASS
+Figure_6,c,figure_csv/Figure_6/panel_c.csv,results/CR_FIGURE_NARRATIVE_20261205/FIGURE_PAIR_CODES.csv; results/CR_REVISION_20261126/FIGURE_PAIR_CODES.csv,PASS
+Figure_6,d,figure_csv/Figure_6/panel_d.csv,results/CR_FIGURE_NARRATIVE_20261205/FIGURE_PAIR_CODES.csv; results/CR_REVISION_20261126/FIGURE_PAIR_CODES.csv,PASS
+Figure_6,e,figure_csv/Figure_6/panel_e.csv,results/CR_FIGURE_NARRATIVE_20261205/FIGURE_PAIR_CODES.csv; results/CR_REVISION_20261126/FIGURE_PAIR_CODES.csv,PASS
+Figure_6,f,figure_csv/Figure_6/panel_f.csv,results/CR_REVISION_20261126/RAW_UNIT_SUMMARY.csv,PASS
+Figure_6,g,figure_csv/Figure_6/panel_g.csv,results/CR_REVISION_20261126/RAW_UNIT_SUMMARY.csv,PASS
+Figure_6,h,figure_csv/Figure_6/panel_h.csv,results/CR_REVISION_20261126/RAW_UNIT_SUMMARY.csv,PASS
+Figure_6,identifiers,figure_csv/Figure_6/panel_identifiers.csv,results/CR_FIGURE_NARRATIVE_20261205/FIGURE_PAIR_CODES.csv; results/CR_REVISION_20261126/FIGURE_PAIR_CODES.csv,PASS
+Supplementary_Figure_1,a,figure_csv/Supplementary_Figure_1/panel_a.csv,results/CR_FIGURE_NARRATIVE_20261205/PLOT_PAYLOAD.json,PASS
+Supplementary_Figure_2,a,figure_csv/Supplementary_Figure_2/panel_a.csv,results/CR_FIGURE_NARRATIVE_20261205/PLOT_PAYLOAD.json,PASS
+Supplementary_Figure_2,b,figure_csv/Supplementary_Figure_2/panel_b.csv,results/CR_FIGURE_NARRATIVE_20261205/PLOT_PAYLOAD.json,PASS
+Supplementary_Figure_2,c,figure_csv/Supplementary_Figure_2/panel_c.csv,results/CR_FIGURE_NARRATIVE_20261205/PLOT_PAYLOAD.json,PASS
+Supplementary_Figure_3,a,figure_csv/Supplementary_Figure_3/panel_a.csv,results/CR_FIGURE_NARRATIVE_20261205/PLOT_PAYLOAD.json,PASS
+Supplementary_Figure_3,b,figure_csv/Supplementary_Figure_3/panel_b.csv,results/CR_FIGURE_NARRATIVE_20261205/PLOT_PAYLOAD.json,PASS
+Supplementary_Figure_3,c,figure_csv/Supplementary_Figure_3/panel_c.csv,results/CR_FIGURE_NARRATIVE_20261205/PLOT_PAYLOAD.json,PASS
+Supplementary_Figure_4,a,figure_csv/Supplementary_Figure_4/panel_a.csv,results/CR_FIGURE_NARRATIVE_20261205/PLOT_PAYLOAD.json,PASS
+Supplementary_Figure_4,b,figure_csv/Supplementary_Figure_4/panel_b.csv,results/CR_FIGURE_NARRATIVE_20261205/PLOT_PAYLOAD.json,PASS
+Supplementary_Figure_4,c,figure_csv/Supplementary_Figure_4/panel_c.csv,results/CR_FIGURE_NARRATIVE_20261205/PLOT_PAYLOAD.json,PASS
+Supplementary_Figure_5,a,figure_csv/Supplementary_Figure_5/panel_a.csv,results/CR_FIGURE_NARRATIVE_20261205/PLOT_PAYLOAD.json,PASS
+Supplementary_Figure_5,b,figure_csv/Supplementary_Figure_5/panel_b.csv,results/CR_FIGURE_NARRATIVE_20261205/PLOT_PAYLOAD.json,PASS
+Supplementary_Figure_5,c,figure_csv/Supplementary_Figure_5/panel_c.csv,results/CR_FIGURE_NARRATIVE_20261205/PLOT_PAYLOAD.json,PASS
+Supplementary_Figure_5,d,figure_csv/Supplementary_Figure_5/panel_d.csv,results/CR_FIGURE_NARRATIVE_20261205/PLOT_PAYLOAD.json,PASS
+Supplementary_Figure_6,a,figure_csv/Supplementary_Figure_6/panel_a.csv,results/CR_LIBS_LINKAGE_20261205/ACQUISITION_FOLD_MEANS.csv,PASS
+Supplementary_Figure_6,b,figure_csv/Supplementary_Figure_6/panel_b.csv,results/CR_LIBS_LINKAGE_20261205/PRIMARY_ACTION_TRANSITIONS.csv,PASS
+Supplementary_Figure_6,c,figure_csv/Supplementary_Figure_6/panel_c.csv,results/CR_LIBS_LINKAGE_20261205/FOLD_CHANGE_TOTALS.csv,PASS
+Supplementary_Figure_6,d,figure_csv/Supplementary_Figure_6/panel_d.csv,results/CR_LIBS_LINKAGE_20261205/FOLD_CHANGE_TOTALS.csv,PASS
+Supplementary_Figure_6,e,figure_csv/Supplementary_Figure_6/panel_e.csv,results/CR_LIBS_LINKAGE_20261205/LINKAGE_SUMMARY.csv,PASS
+Supplementary_Figure_6,f,figure_csv/Supplementary_Figure_6/panel_f.csv,results/CR_LIBS_LINKAGE_20261205/ILLUSTRATIVE_MATERIAL_PAIRS.csv,PASS
+Supplementary_Figure_7,a,figure_csv/Supplementary_Figure_7/panel_a.csv,results/CR_NONLINEAR_20261205/FOLD_MEANS_WITH_RIDGE.csv,PASS
+Supplementary_Figure_7,b,figure_csv/Supplementary_Figure_7/panel_b.csv,results/CR_NONLINEAR_20261205/TARGET_FOLD_MEANS.csv,PASS
+Supplementary_Figure_7,c,figure_csv/Supplementary_Figure_7/panel_c.csv,results/CR_LIBS_LINKAGE_20261205/RESULTS.json; results/CR_NONLINEAR_20261205/RESULTS.json; results/CR_NONLINEAR_20261205/RF_LEAF_VALUE_QA.json,PASS
+Supplementary_Figure_7,d,figure_csv/Supplementary_Figure_7/panel_d.csv,results/CR_NONLINEAR_20261205/MATCHED_SCALING_CONTEXTS.csv,PASS
+Supplementary_Figure_7,e,figure_csv/Supplementary_Figure_7/panel_e.csv,results/CR_NONLINEAR_20261205/RBF_SELECTION_COUNTS.csv,PASS
+Supplementary_Figure_7,f,figure_csv/Supplementary_Figure_7/panel_f.csv,results/CR_NONLINEAR_20261205/RBF_SELECTION_COUNTS.csv,PASS
